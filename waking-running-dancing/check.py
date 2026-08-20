@@ -13,6 +13,12 @@ def read_vlq(b, i):
 def parse(path):
     d = open(path, "rb").read()
     _h, fmt, ntrk, div = struct.unpack(">IHHH", d[4:14])
+    # read the tempo rather than assuming it - the rock version runs at 92
+    # and every duration was reported as if it were 66
+    bpm = 120.0
+    k = d.find(b"\xFF\x51\x03")
+    if k > 0:
+        bpm = 60_000_000.0 / int.from_bytes(d[k+3:k+6], "big")
     i, tracks = 14, []
     for _ in range(ntrk):
         tl = struct.unpack(">I", d[i+4:i+8])[0]
@@ -38,14 +44,14 @@ def parse(path):
             elif hi in (0xA0, 0xB0, 0xE0): j += 2
         if notes: tracks.append((name, notes))
         i = end
-    return div, tracks
+    return div, tracks, bpm
 
-for d in ("acoustic", "band"):
+for d in ("acoustic", "band", "rock"):
     print("\n%s/" % d)
     for f in sorted(glob.glob(d + "/*.mid")):
-        div, tr = parse(f)
+        div, tr, bpm = parse(f)
         n = [x for _nm, ns in tr for x in ns]
-        secs = max(x[1] + x[2] for x in n) * 60.0 / (div * 66)
-        print("  %-18s %d tracks %5d notes %6.1f s   %s" % (
-            os.path.basename(f), len(tr), len(n), secs,
+        secs = max(x[1] + x[2] for x in n) * 60.0 / (div * bpm)
+        print("  %-18s %d tracks %5d notes %6.1f s @%3.0f  %s" % (
+            os.path.basename(f), len(tr), len(n), secs, bpm,
             ", ".join(nm for nm, _ in tr)))

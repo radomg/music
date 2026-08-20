@@ -54,6 +54,11 @@ s = s.replace(
                 # phrase: a phrase is two bars, so solo_from=1 alone pushed
                 # the entry to bar 3 when bar 2 was wanted
                 sn = [n for n in sn if n[1] >= offset + r * BAR + 4 * BEAT]
+            if cfg.get("double_stops"):
+                # thicken the pushes only - the loudest section wants weight
+                # where the band leans, not everywhere
+                sn = sn + HA.double_stops(sn, set(cfg["double_stops"]),
+                                          offset=offset)
             if cfg.get("harmonise"):
                 # both lines go to the same track, so it reads as one thicker
                 # instrument rather than two players
@@ -210,7 +215,7 @@ s = s.replace(
 
 attach = [
     ('("00_theme",   "Waking",',   'kit=DR.WAKING, kit_gain=0.85, blue=True, solo="00_theme", solo_from=0, solo_skip_bar=True,'),
-    ('("01_chords",  "Running",',  'kit=DR.RUNNING, blue=True, solo="01_chords",'),
+    ('("01_chords",  "Running",',  'kit=DR.RUNNING, blue=True, double_stops=(7, 23), solo="01_chords",'),
     ('("3b_triplet", "Dancing",',  'kit=DR.DANCING, kit_step=160, solo="3b_triplet", harmonise=True, harm_delay_per_phrase=[120, 160, 120, 160],'),
     ('("3c_travis",  "Talking",',  'kit=DR.TALKING, blue=True, solo="3c_travis",'),
     ('("3d_cascade", "Sitting",',  'kit=DR.SITTING, kit_gain=0.8, solo="3d_cascade", solo_from=0, solo_second_bar_only=True,'),

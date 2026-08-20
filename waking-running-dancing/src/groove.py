@@ -256,9 +256,19 @@ def sanitize(notes, min_gap=6):
     out = []
     for p, group in by.items():
         group.sort(key=lambda n: n[1])
-        for a, b in zip(group, group[1:]):
+        drop = set()
+        for i, (a, b) in enumerate(zip(group, group[1:])):
             if a[1] + a[2] > b[1] - min_gap:
-                a[2] = max(30, b[1] - min_gap - a[1])
-        out.extend(tuple(n) for n in group)
+                room = b[1] - min_gap - a[1]
+                if room < 20:
+                    # Too close to separate by trimming. The old code clamped
+                    # to a 30-tick floor and left the overlap in place, which
+                    # is a stuck note on that pitch. A note under 20 ticks is
+                    # a few milliseconds and inaudible, so the earlier one is
+                    # dropped instead of being kept at a length that collides.
+                    drop.add(i)
+                else:
+                    a[2] = room
+        out.extend(tuple(n) for i, n in enumerate(group) if i not in drop)
     out.sort(key=lambda n: (n[1], n[0]))
     return out

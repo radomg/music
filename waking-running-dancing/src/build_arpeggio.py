@@ -599,7 +599,15 @@ def theme_nobend(offset=0):
             g.append((bass, t, 2 * BEAT - 15, 84))            # lower voice holds
             g.append((top, t + 6, BEAT + OVERLAP, 92))        # struck
         elif i in (1, 7):
-            g.append((top, t + 6, BEAT - 21, 74))             # hammered / pulled
+            # The hammer velocity is compensated for the accent map. Beats 2
+            # and 8 are the two weakest slots in ACC_THEME (0.80 and 0.76),
+            # and they are exactly where the hammered notes fall - so the
+            # articulation drop and the phrase taper were compounding and the
+            # pull-off came out at 55% of the note before it, where 75-80% is
+            # what reads as hammered rather than as a mistake. Dividing here
+            # leaves the articulation drop and cancels the double dip.
+            g.append((top, t + 6, BEAT - 21,
+                      int(round(74 / ACC_THEME[i]))))
         else:
             g.append((bass, t, BEAT - 15, 84))
             g.append((top, t + 6, BEAT - 21, 92))

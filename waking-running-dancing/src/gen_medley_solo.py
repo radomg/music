@@ -15,7 +15,9 @@ BEAT, S16 = 480, 120
 # Two octaves of each chord, so a rising contour has somewhere to go. With one
 # octave the line kept hitting the ceiling and repeating the same G5.
 def _oct(base):
-    return sorted(set(base + [p + 12 for p in base if p + 12 <= 86]))
+    # Ceiling raised to E6. At 86 the A7 chord had only two notes above A5, so
+    # the closing descent could not start on E6 and repeated C#6 instead.
+    return sorted(set(base + [p + 12 for p in base if p + 12 <= 88]))
 
 TONES = [_oct(t) for t in (
     [69, 73, 76, 79], [74, 78, 69, 81], [76, 68, 71, 64], [71, 74, 78, 69],
@@ -24,8 +26,8 @@ TONES = [_oct(t) for t in (
 
 def tone(pos, want, prev=None):
     """pos is a 16th index across the whole 8-bar medley."""
-    bar = pos // 16
-    beat_in_bar = (pos % 16) // 4
+    bar = int(pos) // 16
+    beat_in_bar = int(int(pos) % 16) // 4
     ground_beat = (bar % 2) * 4 + beat_in_bar
     opts = TONES[ground_beat]
     best = min(abs(p - want) for p in opts)
@@ -39,12 +41,12 @@ def tone(pos, want, prev=None):
 POS = [
     2, 4, 6,            # bar 1  Waking
     16, 18, 20, 22,     # bar 2  Running
-    32, 35, 38,         # bar 3  Dancing
+    32, 34.67, 37.33,   # bar 3  Dancing - TRIPLET positions
     48, 49, 51, 54,     # bar 4  Talking
     64, 68, 72,         # bar 5  Sitting
     80, 82, 84, 86, 88, # bar 6  Smiling
     96, 100, 104,       # bar 7  Dreaming
-    112, 114, 117, 120, # bar 8  Waking - the motif, then the landing
+    112, 113, 114, 116, 117, 118, 120,   # bar 8 - a descending run
 ]
 CONTOUR = [
     69, 73, 76,
@@ -54,7 +56,15 @@ CONTOUR = [
     76, 80, 83,
     85, 83, 80, 78, 76,
     74, 71, 69,
-    69, 78, 76, 69,     # the Waking motif: up a sixth, part-way back, home
+    # A descending run into the final chord. Written against what each beat
+    # can actually play: bar 8 covers ground beats 5-8, so the first three
+    # notes sit on A7, the next three on Bm7 and the last on D. Asking for a
+    # smooth scale instead gave repeated notes and an F#5 that rose in the
+    # middle of the descent.
+    #   A7   E6  C#6 A5
+    #   Bm7  F#5 D5  B4
+    #   D    A4
+    88, 85, 81, 78, 74, 71, 69,
 ]
 DUR = [
     2, 2, 2,
@@ -64,7 +74,7 @@ DUR = [
     4, 4, 4,
     2, 2, 2, 2, 2,
     4, 4, 4,
-    2, 3, 3, 8,
+    1, 1, 2, 1, 1, 2, 8,
 ]
 
 line, prev = [], None
@@ -84,7 +94,7 @@ for pos, want, dur in zip(POS, CONTOUR, DUR):
 BLUE_RESOLVES = {1: 0, 4: 3}          # C# <- C natural,  E <- D#
 blue = []
 for pos, p, dur in line:
-    if pos < 96:                      # bars 7 and 8 only
+    if not (96 <= pos < 112):         # bar 7 only - bar 8 is the descent
         continue
     flat = BLUE_RESOLVES.get(p % 12)
     if flat is None:
@@ -98,9 +108,28 @@ for pos, p, dur in line:
 # flat fifth to lean into. Rather than bend the motif to suit the device, a
 # D#-E pair is dropped into the gap the motif already leaves between its
 # second and third notes. It shadows the descent without displacing anything.
-blue.append((115, 75, 1))             # D#5, the flat fifth
-blue.append((116, 76, 2))             # resolving up to E5
+
 line = sorted(line + blue)
+
+# Close the gaps between bars. Each bar's notes were clustered in its first
+# half, leaving two beats of silence before the next - so the "continuous
+# line" was really eight short bursts. The last note of each bar now rings
+# until the next one begins, which is what makes it read as one phrase
+# crossing the section boundaries rather than as a series of quotations.
+BAR16 = 16
+_by_bar = {}
+for pos, p, dur in line:
+    _by_bar.setdefault(int(pos) // BAR16, []).append((pos, p, dur))
+_out = []
+for bar in sorted(_by_bar):
+    grp = sorted(_by_bar[bar])
+    nxt = min((q for b2 in _by_bar if b2 > bar for q, _p, _d in _by_bar[b2]),
+              default=None)
+    for i, (pos, p, dur) in enumerate(grp):
+        if i == len(grp) - 1 and nxt is not None:
+            dur = max(dur, int(nxt - pos))
+        _out.append((pos, p, dur))
+line = sorted(_out)
 
 src = '''#!/usr/bin/env python3
 """
@@ -131,10 +160,18 @@ LINE = %r
 
 
 def build(offset, vel=84):
-    """Whole medley solo, positioned from the medley's first tick."""
+    """
+    Whole medley solo, positioned from the medley's first tick.
+
+    Positions are 16ths, but bar 3 quotes the triplet section and its three
+    notes are placed on thirds of a beat instead. Left on the 16th grid they
+    played dotted eighths against a guitar in triplets - three against four,
+    on top of the bar's own three-in-a-beat, which is where the medley went
+    murky.
+    """
     out = []
     for pos, p, dur in LINE:
-        out.append((p, offset + pos * S16, dur * S16 - 25, vel))
+        out.append((p, offset + int(round(pos * S16)), dur * S16 - 25, vel))
     return out
 ''' % (line,)
 open('medley_solo.py','w').write(src)

@@ -68,14 +68,15 @@ def _blue_before(target, lead_ticks=S16, vel_drop=8, beat=None):
     return (p - 1, s - lead_ticks, lead_ticks - 12, max(1, v - vel_drop))
 
 
-def decorate(notes, phrase_len=8 * BEAT, phrases=(1, 3), max_per_phrase=2,
+def decorate(notes, phrase_len=8 * BEAT, phrases=(0, 1, 2, 3), max_per_phrase=3,
              offset=0):
     """
     Add blue notes to the given phrases of a solo line.
 
-    `phrases` are indices - (1, 3) means the second and fourth statements,
-    leaving the first and third plain so there is something to be a departure
-    from.
+    `phrases` are indices. Restricting to the later statements keeps the first
+    plain so there is something to be a departure from - but where a section
+    is long and the solo sparse, using every phrase is the difference between
+    a colour and a rarity nobody notices.
     """
     out = list(notes)
     added = {}

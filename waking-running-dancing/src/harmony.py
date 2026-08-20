@@ -109,3 +109,39 @@ def harmonise(lead, delay=4, alternate=None, vel_drop=12):
         out.append((third_below(p, beat), s + d, max(60, l - d // 2),
                     max(1, v - vel_drop)))
     return out
+
+
+def double_stops(notes, positions, step=None, table=None, offset=0):
+    """
+    Thicken chosen notes into two-note stops, a third or fourth below.
+
+    A single line is the wrong texture for the loudest section in a piece.
+    Rock and blues leads play double stops exactly where the band leans -
+    on the chord change - and Running's anticipations are precisely that
+    moment. One extra note on the push makes the lead arrive with the
+    guitar instead of over it.
+
+    `positions` are grid positions (in `step` units) to thicken. The added
+    note is picked from the chord ARRIVING at that position, since these
+    land on anticipations where the guitar has already moved.
+    """
+    step = step or (BEAT // 4)
+    table = table or CHORD_PCS
+    ANTICIPATED = {7: 2, 23: 6}
+    out = []
+    for p, s, l, v in notes:
+        # position WITHIN the phrase. Measured absolutely, only the first
+        # phrase ever matched - every later one is offset by a whole phrase
+        # and its 16th 7 is 16th 39, 71, 103.
+        pos = int(round(((s - offset) % (8 * BEAT)) / float(step)))
+        if pos not in positions:
+            continue
+        beat = ANTICIPATED.get(pos, int(s // BEAT) % 8)
+        pcs = table[beat % 8]
+        # nearest chord tone a third to a fifth below
+        cand = [q for q in range(p - 7, p - 2) if q % 12 in pcs]
+        if not cand:
+            continue
+        out.append((max(cand), s + 6, max(60, l - 10), max(1, v - 14)))
+    return out
+

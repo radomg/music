@@ -619,7 +619,15 @@ def theme_nobend(offset=0):
             g.append((bass, t, 2 * BEAT - 15, 84))            # lower voice holds
             g.append((top, t + 6, BEAT + OVERLAP, 92))        # struck
         elif i in (1, 7):
-            g.append((top, t + 6, BEAT - 21, 74))             # hammered / pulled
+            # The hammer velocity is compensated for the accent map. Beats 2
+            # and 8 are the two weakest slots in ACC_THEME (0.80 and 0.76),
+            # and they are exactly where the hammered notes fall - so the
+            # articulation drop and the phrase taper were compounding and the
+            # pull-off came out at 55% of the note before it, where 75-80% is
+            # what reads as hammered rather than as a mistake. Dividing here
+            # leaves the articulation drop and cancels the double dip.
+            g.append((top, t + 6, BEAT - 21,
+                      int(round(74 / ACC_THEME[i]))))
         else:
             g.append((bass, t, BEAT - 15, 84))
             g.append((top, t + 6, BEAT - 21, 92))
@@ -769,7 +777,7 @@ SECTIONS = [
         # order, so the accent map runs shallow here and voice_accent is off -
         # it would fight the pick direction. Swing sits on the 16th grid
         # because that is the grid the hand is actually working.
-        dict(kit=DR.RUNNING, blue=True, solo="01_chords", swing=0.08, grid=S16TH, seed=3, jitter=5, group_window=40,
+        dict(kit=DR.RUNNING, blue=True, double_stops=(7, 23), solo="01_chords", swing=0.08, grid=S16TH, seed=3, jitter=5, group_window=40,
              slot_accent=ACC_CHORDS, accent_depth=0.5,
              pass_gain=(0.95, 1.00, 1.06, 0.98),
              # no high E here: a strum is one sweep of the hand, and the
@@ -895,6 +903,11 @@ def section_notes(fn, cfg, offset=0):
                 # phrase: a phrase is two bars, so solo_from=1 alone pushed
                 # the entry to bar 3 when bar 2 was wanted
                 sn = [n for n in sn if n[1] >= offset + r * BAR + 4 * BEAT]
+            if cfg.get("double_stops"):
+                # thicken the pushes only - the loudest section wants weight
+                # where the band leans, not everywhere
+                sn = sn + HA.double_stops(sn, set(cfg["double_stops"]),
+                                          offset=offset)
             if cfg.get("harmonise"):
                 # both lines go to the same track, so it reads as one thicker
                 # instrument rather than two players

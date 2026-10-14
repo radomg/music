@@ -1,0 +1,262 @@
+SUMMER IN THE AUTUMN - VIDEO AND IMAGE PROMPTS
+(project name: "Our Summer"; title chosen 13 Oct 2026: "Summer in the Autumn",
+ Bulgarian: "Лято през есента")
+==================================================
+
+CONTENTS
+  Part 1  Clips already made (A1, transitions, A2)
+  Part 2  B1 images - apart
+  Part 3  B2 images - together
+  Part 4  Animating the B images
+  Part 5  Cover - chosen picture and why it works       (new, 14 Oct)
+  Part 6  The later-life series: Sofia, Prague, lake     (new, 14 Oct)
+  Part 7  "Drawn by a 12-year-old" redraw prompt         (new, 14 Oct)
+  Part 8  Thunder picture (summer storm in the sun)      (new, 14 Oct)
+  Part 9  Facebook story - how it was made               (new, 14 Oct)
+  Style checklist for every new picture                  (end of file)
+
+STORY ORDER (follows the song)
+  A1  - summer, she is alone under the linden
+  B1  - years apart: studying, friends, cinema, first jobs
+  A2  - "Пак ще се срещнем": they meet again, walk in the night
+  B2  - life together: apartment, children, school, children fly away
+  A3  - "Литнаха нашите дни": autumn, children's laughter, leaves
+  Coda- "Лято, лято е... Есен, есен е"
+
+HOW TO USE
+  * Images: make them in Copilot. Attach the three reference pictures:
+      image 1 = the sunny picture (her alone under the linden)
+      image 2 = the night walk
+      image 3 = the autumn picture
+  * Videos: make them in Gemini, using the image as the start frame
+    (and, for transitions, a second image as the end frame).
+  * Each B section is about 28 seconds = 3-4 clips of about 10 seconds.
+  * If faces drift: attach the closest previous picture as the reference
+    instead, so each picture copies the one before it.
+
+
+##################################################
+PART 1 - CLIPS ALREADY MADE (kept here for reference)
+##################################################
+
+--- A1 still (animate the sunny picture) ---
+Animate this colored-pencil / crayon drawing very gently. Keep the drawing exactly as it is - same girl, same face, same composition, same pencil texture. Fixed camera, no zoom, no pan.
+Only small movements: linden leaves and blossoms swaying in a warm breeze, a few blossoms drifting down, sunlight glittering on the lake, the sailboats drifting slowly, the girl breathing softly with a dreamy smile.
+Calm, slow, summery. No new objects, no new people, no text.
+
+--- Transition 1: A1 -> A2 (start: sunny picture, end: night walk) ---
+Start frame: the first image. End frame: the second image. Keep the colored-pencil / crayon drawing style exactly the same for the whole clip, with visible pencil strokes and paper texture.
+A gentle time-lapse from a sunny summer afternoon to a warm summer night in the same lakeside village. The sun slowly sinks and the sky turns gold, then rose, then deep blue with soft swirling strokes; the moon rises and its light spreads across the lake. Linden blossoms drift down through the whole clip.
+The girl under the linden tree opens her eyes, smiles, and stands up as if she has heard someone coming. The camera glides slowly and smoothly along the stone wall path, and as night falls the young man appears beside her and they walk together, glancing at each other, arriving exactly at the composition of the end frame. Window lights and the lantern come on one by one.
+Slow, tender, dreamy pacing. One continuous camera move, no cuts, no sudden changes, no new characters.
+
+--- A2: the meeting (end frame: night walk) ---
+End frame: the attached image. Keep the colored-pencil / crayon drawing style exactly the same throughout: visible pencil strokes, paper texture, the swirling night sky with the moon. Keep both characters' faces, hair and clothes exactly as in the image.
+A warm summer night in the lakeside village. The girl in the white floral dress stands alone under the blooming linden tree by the old stone wall, next to the glowing lantern, looking down the path, waiting. Linden blossoms drift slowly in the air, the moon shines on the lake.
+The young man in the white shirt walks up the stone path toward her. She sees him, her face lights up with a big smile, and she runs the last few steps to him; they hug warmly under the linden tree, blossoms falling around them.
+Then they let go, take each other's hand and start walking together along the path, smiling at each other, arriving exactly at the composition of the end frame.
+Slow, tender, joyful pacing. One continuous shot, gentle camera movement, no cuts, no fades, no ghost images, no new people, no text.
+
+--- Transition 2: A2 -> A3 (start: night walk, end: autumn picture) ---
+Start frame: the first image. End frame: the second image. Keep the colored-pencil / crayon drawing style exactly the same for the whole clip, with visible pencil strokes and paper texture.
+Time passes from a summer night to an autumn evening. The couple keeps walking slowly along the stone wall path. Around them the seasons change like turning pages: the night sky fades into a golden-orange sunset, the linden blossoms falling from above slowly become orange and red autumn leaves, the green trees turn gold, and the summer dress and shirt change into warm autumn clothes - a red scarf, an orange sweater, a jacket - while they walk.
+Children run onto the scene by the lake, laughing and throwing leaves, with a small dog chasing them, as the camera arrives exactly at the composition of the end frame.
+Slow, warm, nostalgic pacing. One continuous camera move, no cuts, no new adults.
+
+
+##################################################
+PART 2 - B1: APART (images in Copilot)
+##################################################
+Split-screen: her on the left, him on the right - two parallel lives.
+
+--- B1 image 1: studying ---
+Use the three attached images as references for style and characters only - not for the scene or background. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm storybook feel. Same girl (long wavy auburn hair, as in image 1) and the same young man (messy dark brown hair, as in images 2 and 3). Square format, no text.
+A split-screen picture divided by a soft vertical line. Left half: the girl studying late at a library desk, piles of books, a warm desk lamp, chin resting on her hand. Right half: the young man studying in his small student room at night, notebooks spread out, a mug of tea, a window with city lights. Both look tired but hopeful.
+
+--- B1 image 2: friends (v2 - she talks about a book, he plays guitar) ---
+(Attach B1 image 1 and B1 image 3 as references - they have the right look and age.)
+Use the attached images as references for style and characters only - not for the scene. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm storybook feel. Same young woman with long wavy auburn hair and the same young man with messy dark brown hair, exactly as in the attached images. They are university students in their early twenties - adult faces, adult body proportions, not children, not teenagers. Square format, no text.
+A split-screen picture divided by a soft vertical line. Left half: the young woman walking along a tree-lined city street on a summer evening with her best friend, holding an open book and talking about it with excitement, her friend listening and smiling; warm golden light through the leaves. Right half: the young man sitting on a balcony or a low wall at sunset with a friend, playing an acoustic guitar, his friend tapping a rhythm on his knee and singing along; a city skyline glowing behind them.
+
+--- B1 image 3: first jobs (v2 - law firm / software company) ---
+(Attach the current B1.3 and B1.1 pictures as references.)
+Use the attached images as references for style and characters only - not for the scene. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm daylight. Same young woman with long wavy auburn hair and the same young man with messy dark brown hair, exactly as in the attached images, now a few years older - young professionals in their mid-twenties, adult faces and adult proportions. Square format, no text, no readable writing on screens or papers.
+A split-screen picture divided by a soft vertical line, bright daytime.
+Left half - a law firm: she wears a smart blazer over a blouse, standing by a tall office window with a thick legal file held against her chest; behind her, dark wooden shelves full of law books, a small brass scale of justice on a desk, and two colleagues in suits discussing documents at a meeting table.
+Right half - a software company: he wears a casual shirt with a company badge on a lanyard, standing by a big window holding a coffee mug; behind him, an open-plan office with desks full of monitors showing colourful lines of code, a whiteboard covered with sticky notes, and colleagues in hoodies chatting around a laptop.
+Outside both windows, the same blooming linden tree with pale yellow blossoms, as if it were one tree. In the middle of their busy days, both have stopped for a moment and gaze out at it, smiling softly, their poses mirroring each other - as if they are thinking of each other.
+
+
+##################################################
+PART 3 - B2: TOGETHER (images in Copilot)
+##################################################
+One shared frame from here on.
+
+--- B2 image 1: their first apartment ---
+Use the three attached images as references for style and characters only - not for the scene or background. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm storybook feel. Same girl (long wavy auburn hair, as in image 1) and the same young man (messy dark brown hair, as in images 2 and 3). Square format, no text.
+The couple moving into their first small apartment: cardboard boxes everywhere, she holds up a new key with a big smile, he carries a box, both laughing; sunlight through the window, a linden branch in bloom outside.
+
+--- B2 image 2: a family ---
+Use the three attached images as references for style and characters only - not for the scene or background. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm storybook feel. Same woman (long wavy auburn hair, as in image 1) and the same man (messy dark brown hair, as in images 2 and 3), a few years older. Square format, no text.
+The same apartment a few years later, cozy and lived-in, with plants and family photos on the wall. She sits on the sofa holding a baby, he sits beside them with his arm around her, a little child plays on the rug with wooden toys. Warm evening lamplight.
+
+--- B2 image 3: first day of school ---
+Use the three attached images as references for style and characters only - not for the scene or background. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm storybook feel. Same woman (long wavy auburn hair, as in image 1) and the same man (messy dark brown hair, as in images 2 and 3), a few years older. The children look like the children in image 3. Square format, no text.
+The first day of school: the parents walk two small children to the school gate, the children with new backpacks and bunches of flowers for the teacher, other families in the background, golden September sunlight.
+
+--- B2 image 4: the children fly away ---
+Use the three attached images as references for style and characters only - not for the scene or background. Same colored-pencil / crayon style: visible pencil strokes, paper texture, warm storybook feel. Same woman (long wavy auburn hair, as in image 1) and the same man (messy dark brown hair, as in images 2 and 3), now older, with hints of grey in their hair. Square format, no text.
+At a large airport window: the couple holding hands, waving goodbye to their grown-up children who walk toward a plane with suitcases and turn to wave back; outside, a plane takes off into a golden evening sky. Bittersweet and proud.
+
+
+##################################################
+PART 4 - ANIMATING THE B IMAGES (videos in Gemini)
+##################################################
+Use each B image as the start frame. Same prompt every time,
+only the last line (what moves) changes.
+
+--- Base animation prompt ---
+(Attach the picture as the START FRAME, not just as an image in the chat.)
+Use the attached image as the exact first frame. The characters are young adults in their early twenties - adult faces and adult body proportions, exactly as in the image. Do not make them younger, do not redraw the scene.
+Animate this colored-pencil drawing gently. Keep the style, faces, clothes and composition exactly as they are. Fixed camera or a very slow drift, no cuts, no fades, no new people, no text.
+Only small natural movements: [MOVEMENT]
+
+--- [MOVEMENT] for each image ---
+B1-1 studying:      pages turning, the lamp light flickering softly, she sighs and smiles, he stretches and sips his tea, city lights twinkling outside his window.
+B1-2 friends:       on the left the two young women walk slowly, she turns a page and talks, leaves sway above them; on the right his fingers move on the guitar strings, his friend taps the rhythm and sings, the sunset glows.
+B1-3 first jobs:    linden leaves and blossoms swaying outside both windows, both slowly turn their heads toward the window at the same moment and smile.
+B2-1 apartment:     she turns the key in her fingers and laughs, he sets the box down, sunlight moving across the room, the linden branch swaying outside.
+B2-2 family:        the baby moving its little hands, the child stacking toy blocks, the parents smiling at each other, lamplight glowing.
+B2-3 school:        the children walking toward the gate and turning to wave, the parents waving back, leaves drifting in the September sunlight.
+B2-4 airport:       the grown children waving and walking to the plane, the plane slowly taking off into the golden sky, the parents squeezing each other's hands.
+
+
+##################################################
+PART 5 - COVER (chosen 13 Oct)
+##################################################
+Cover = the AUTUMN picture (reference image 3): the two of them walking
+along the stone wall by the lake, her eyes closed and arms open, red scarf,
+children throwing leaves with a small dog, the island with the church,
+the sun setting over the water.
+
+  SoundCloud artwork: square crop from the middle (both faces, the island,
+  the children) -> "Summer in the Autumn - cover (square).jpg", 1600x1600.
+  YouTube / Facebook: use the full wide picture (sun and her open arms).
+
+Why it works (use these as rules for new pictures):
+  1. Opposite colours: orange leaves and sweater against the blue lake and
+     violet mountains - each makes the other glow.
+  2. The same crayon strokes everywhere, even in the sky - it reads as one
+     hand-made object. Smooth AI gradients are what give pictures away.
+  3. Movement: wind in her hair, open arms, jumping children, falling
+     leaves. People move instead of posing.
+  4. Depth in three layers (couple / children / island and sun) with the
+     stone wall leading the eye diagonally.
+  5. It tells the song: children's laughter (A3) and summer light in autumn
+     (the title).
+  6. Small imperfections - big leaves, simple faces, loose perspective.
+
+Tried and rejected: the lake-pier picture (Part 6) as cover - lovely, but
+too brown/yellow next to the autumn picture; a filter cannot make it look
+hand-drawn (tried oil, gouache and "child's drawing" filters - the result
+was muddy or still looked like AI underneath).
+
+
+##################################################
+PART 6 - THE LATER-LIFE SERIES (made 13 Oct, Copilot)
+##################################################
+Four pictures after the children have grown up, same white bichon dog
+in all of them (good continuity):
+  6.1  Sofia, young - by the Alexander Nevsky cathedral, Vitosha behind,
+       icon sellers, cafe and bakery (КАФЕ, ПЕКАРНА). Loose long hair.
+  6.2  Sofia, years later - same place, she has a bun, he has stubble and
+       a plaid shirt. Pairs with 6.1 as "then and now".
+  6.3  Prague - riverside promenade, Charles Bridge, pumpkins.
+  6.4  The lake pier - feet in the water, sailboat, village with a red
+       church tower, sunflowers + falling leaves, the dog asleep.
+
+Fixes if any of them is redone:
+  - 6.1: remove the parked car (only modern object in the scene).
+  - 6.3: shop sign in Cyrillic ("КАФЕ" or "ЦВЕТЯ", not "CORNER SHOP");
+         him in the same plaid shirt as 6.2 and 6.4.
+  - If her hair should not change: add "same loose wavy auburn hair".
+
+--- Prompt to make them match the cover style (attach the cover picture
+    as the style reference and the old picture as the scene reference) ---
+Use the first attached image ONLY for style and colour: bold crayon /
+oil-pastel strokes covering everything including the sky, strong orange
+against blue and violet, warm sunset light. Use the second attached image
+for the scene and the characters. The man and woman are adults in their
+fifties with hints of grey; same small white fluffy dog. Redraw the scene in
+that style: visible strokes everywhere, no smooth gradients, people in
+gentle movement (wind in hair, a laugh, a turn of the head), falling
+leaves. Square format, no text.
+
+
+##################################################
+PART 7 - "DRAWN BY A TALENTED 12-YEAR-OLD" (Copilot)
+##################################################
+(Best option is still a real drawing by our son - photograph it in
+daylight, flat, and Claude can straighten and square it.)
+
+Redraw the attached picture as if a talented 12-year-old drew it by hand
+with colored pencils on white drawing paper. Keep the same scene: the couple
+sitting on the wooden pier with their bare feet in the lake, the big tree
+with autumn leaves, the sailboat, the little village with the red church
+tower, the sunflowers, the sleeping white dog. The man and woman are ADULTS
+in their fifties, not children; only the drawing style is a child's.
+Child-like style: simplified shapes, slightly uneven proportions, simple
+faces, visible back-and-forth pencil hatching, white paper showing through
+the colouring, wobbly outlines, a big round sun with a few rays, falling
+leaves drawn as simple shapes. Not realistic, not polished, no shading
+gradients, no digital effects. A photo of a real sheet of paper lying
+flat, square format, no text.
+
+(The "ADULTS in their fifties" line matters - otherwise the tools turn the
+couple into children when asked for a child's drawing style.)
+
+
+##################################################
+PART 8 - THUNDER PICTURE (summer storm in the sun) - not made yet
+##################################################
+Use the attached images as references for style and characters only - not
+for the scene. Bold crayon / oil-pastel strokes everywhere including the
+sky, same young woman with long wavy auburn hair and the same young man with
+messy dark brown hair, early twenties, adult faces and proportions.
+A sudden summer storm over the lake village: dark violet-blue clouds and a
+distant flash of lightning on one side, while on the other side the sun
+breaks through and lights everything gold. Warm rain is falling in bright
+streaks. The two of them run hand in hand along the stone wall path,
+laughing, soaked, her white floral dress and his white shirt clinging, the
+linden tree tossing in the wind, blossoms flying. Strong contrast: deep blue
+storm against golden sun. Movement everywhere. Square format, no text.
+
+
+##################################################
+PART 9 - FACEBOOK STORY (made 14 Oct)
+##################################################
+"Summer in the Autumn - Facebook story.mp4" - 10 s, 1080x1920, 30 fps.
+  Picture: the cover picture only, one slow pan from the two faces to the
+           children, the island and the sun (gentle 4% zoom-out on the way).
+  Title:   "Summer" (gold) / "in the Autumn" (cream), Lora Bold Italic,
+           fades in at 0.8-2.0 s over the sky, high enough to stay clear
+           of Facebook's name bar.
+  Audio:   first 10 s of the final master (bass walk-up into A1), 1.8 s
+           fade-out.
+  Bottom third left empty for the YouTube / SoundCloud link sticker.
+Earlier story: "Blue Summer, Golden Autumn - Facebook story.mp4" (30 s,
+Gemini clips at quarter speed, B2 end -> A3 -> solo start).
+
+
+==================================================
+STYLE CHECKLIST FOR EVERY NEW PICTURE
+==================================================
+  [ ] crayon / pastel strokes in EVERY area, sky included
+  [ ] orange against blue (or gold against violet) - opposite colours
+  [ ] people moving, not posing
+  [ ] three layers of depth, something leading the eye
+  [ ] adults described as adults ("early twenties" / "in their fifties",
+      "adult faces and proportions")
+  [ ] Cyrillic signs only, no English shop names, no cars
+  [ ] same white fluffy dog in the later-life pictures
+  [ ] for video: attach as START frame, new chat per clip

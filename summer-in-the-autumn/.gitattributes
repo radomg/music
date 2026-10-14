@@ -1,0 +1,8 @@
+*.mid binary
+*.pkl binary
+*.flac binary
+*.jpg binary
+*.png binary
+*.txt text eol=lf
+*.md text eol=lf
+*.py text eol=lf

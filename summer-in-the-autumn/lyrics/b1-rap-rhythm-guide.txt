@@ -1,0 +1,53 @@
+B1 RAP - RHYTHM GUIDE (Asya)  -  v41, relaxed tempo
+============================================================
+
+How to read it: each line of the rap takes one bar (4 beats).
+Count the bar as  1 e & a 2 e & a 3 e & a 4 e & a  (16 small steps).
+Most syllables now sit on 1, &, 2, &, 3, &, 4 - an easy talking speed
+(about 4-5 syllables a second). CAPITALS = stressed, say it stronger.
+Tempo 120 BPM: one bar = 2 seconds. The rap runs from bar 18 to bar 29
+in the app; bars 30-31 the piano climbs back into the second verse.
+
+Track: rap_guide_Asya. The notes follow the chords like a speaking voice:
+normal syllables on one note, stressed ones a little higher, and the
+last syllable of each line falls, the way a sentence ends.
+
+
+bar 18
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  СТРА        ни    ци                по          ПРЪС        ти          те
+bar 19
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ТЯ          е           от          чев         РЪС         ти          те
+bar 20
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  при         глу         ШЕ          на          свет        ли          НА
+bar 21
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  МИС         ли          СПЛЕ        те          ни          в смо       ЛА
+
+bar 22
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ПОГ         лед         ВПЕ         рен         във   ек    РА          на
+bar 23
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ТЪР         си          НЕ          я           И     ма    ВЯ          ра
+bar 24
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ДУ          ми          ПЛА         ва    щи    в кар       ТИ          на
+bar 25
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ИС    ка    ТОЧ   но    НЕ          я           ТОЙ         да          И           ма
+
+bar 26
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ПЯ          на    във   ка          ФЕ          С МЛЯ       ко
+bar 27
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ТЪР         си          ЗНАК        във         ВСЯ         ко
+bar 28
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ДРЕБ        но          МИ          ло          из    ре    ЧЕ          ни    е
+bar 29
+  1     e     &     a     2     e     &     a     3     e     &     a     4     e     &     a     
+  ДЕБ         не    с по  ВИ          ше          но          БДЕ         ни    е

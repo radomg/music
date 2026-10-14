@@ -1,0 +1,50 @@
+SUMMER IN THE AUTUMN - VERSION LOG (v40 onward)
+Earlier steps (v1-v39): cleaning the guitar transcription, the first full
+arrangement, the band version - see midi/milestones/ for the key stages.
+Bar numbers: 'app bars' = bar numbers as shown in FL Studio Mobile.
+
+RAP VERSION (v40, slowed in v41) - DONE
+--------------------------------------------------
+- Our Summer v41.mid (band41.py; v41 = relaxed 8th-note flow, notes follow the chords): piano melody removed in
+  B1 under Asya's rap (app bars 18-29); Bach arpeggios, palm-muted guitar,
+  two chord hits and the climb into A2 kept. New track rap_guide_Asya
+  (one F#4 note per syllable, lyrics attached).
+- Rhythm sheet: "Our Summer - B1 rap rhythm guide.txt".
+- Open question: Gilmour licks in B1 (app bars 20, 21, 25, 28, 29) now
+  overlap the rap - keep, move or remove after hearing it.
+
+v42 (9 Oct)
+--------------------------------------------------
+- Guide track renamed "cello" (GM cello), one octave lower (baked in).
+- Cello velocities raised to the maximum (stressed 127, others 95) =
+  about +1.5 dB; the rest of the requested +9 dB must come from the
+  mixer fader (MIDI velocity can't go higher).
+- Gilmour solo guitar -5.6 dB (velocity x0.724).
+- B1 piano melody restored, 4 dB softer; turn (bar 23) and mordents
+  (bars 27, 31) removed. Kept: chord hits, slide into bar 20, blue note.
+- B2: new cello variation in the same speaking rhythm (app bars 48-59),
+  four patterns, no words yet - can become the B2 rap guide later.
+
+v43 (9 Oct): piano and piano_B merged into one "piano" track (all 2265 notes), checked playable (sustain pedal needed for the B arpeggios).
+v44 (9 Oct): full B1 piano restored exactly as in v39 (volume and ornaments); everything else as v43.
+v45 (9 Oct): A3 harmony moved from lead_guitar_A to the cello at the same pitch (27 notes), staccato: short notes played short, long notes as repeated staccato 8ths; cello softer here (76-90). Guitar keeps the melody alone in A3.
+v46 (9 Oct): A3 cello removed - harmony back on lead_guitar_A as before (v46 = v44). Palmer guitar keeps the Bach arpeggios; cello stays in B1/B2 only. Rado: the cello in A3 killed the harmony and the beauty of the solo.
+v46 (9 Oct): A3 cello harmony removed - harmony back on lead_guitar_A as before (v46 = v44). Cello stays only in B1/B2; palm-muted guitar (lead_guitar_B) and cello stay separate tracks.
+v47 (9 Oct): cello doubles the A3 MELODY an octave below the guitar (legato, 20 of 27 notes; short passing notes that would rub a semitone against the piano in that register are left out, cello holds/breathes instead). Guitar duet in A3 unchanged.
+DECISION (9 Oct): no cello in A3 at all (harmony and melody versions both tried, both rejected). Current version = v46. A3 belongs to the guitar duet.
+TITLE IDEA (10 Oct): "Blue Summer, Golden Autumn" - Rado likes it (for the vocal version / video). Instrumental upload: "Our Blue Summer".
+v48 (12 Oct): TEST - A2 only (app bars 33-47) opened up: piano thinned (no bass doubling, top 3 notes, hits on 1, &2, &4, -1.5 dB), palm-muted guitar 8th-note root pulse, cello rhythmic pattern like B. A1, A3, B unchanged. Based on v46.
+v49 (12 Oct): open modern texture in A1 (app 3-17), A2 (33-47), A3 (63-77); drop bars kept. Piano: 3-note voicings in the upper-middle register, louder (avg vel ~85-90); A1 tresillo 3+3+2 hits, A2 flowing broken chords, A3 syncopated with anticipation. Palm-muted guitar: A1 quarters + 8th pair, A2 straight 8ths, A3 8ths with octave. Cello rhythmic: A1 sparse, A2 as v48, A3 driving. Notes that would rub against melody/bass are left out. B sections, coda, guitar melody/duet unchanged.
+v50 (12 Oct): A-section piano rewritten in 70s singer-songwriter ballad style (flowing RH 8ths, sus4->3 hammer on beat 2, 5-6 neighbour on beat 4, anticipation of next chord, LH open fifths/octaves in tenor register). A1 softer, A3 octave-doubled tops. Palmer + cello as v49.
+v51 (12 Oct): A-section piano = 70s ballad voicings (sus4->3 hammer on the &2, 5-6 lift on beat 4, anticipation of next chord, LH open fifths in tenor) played on the ORIGINAL A rhythm of each bar (strum pattern). Palmer + cello as v49.
+v52 (12 Oct): cello removed from all A sections (stays in B only). A piano now hits/accents with the guitar melody wherever the melody enters off-beat and holds (26 places; next chord when the melody anticipates the bar line). Palmer unchanged.
+v53 (12 Oct): first piano bar is now a full 4/4 bar (bass A-B-C# intro = pickup); everything after moves 0.5 s later (all section times +0.5 s). Palm-muted guitar added in coda stages 2-3 (coda bars 9-24), softer.
+v54 (12 Oct): opening = bass walk-up A-B-C# -> D, then bar 1 is an exact copy of the A2 opening bar (piano alone, original full strummed Dadd9 on 1, &2, 4, &4); A1 modern texture from bar 2. Rest as v53.
+v55 (12 Oct): piano intro bar removed - bass walk-up A-B-C# (3 beats) leads straight into A1 (modern texture). Song is 1.5 s shorter than v46/v47 (section times: A1 0:00-0:31.5, B1 0:31.5-0:59.5, A2 -1:31.5, B2 -1:59.5, A3 -2:31.5, coda -3:23.5).
+v56 (13 Oct): lead_guitar_B renamed "muted_strat" (Rado uses a muted Strat sound). Coda strat ~3.5 dB louder. In A the strat accents the melody anticipations (next chord root when melody anticipates the bar line, 8th after slightly softer; 9 extra hits in A1).
+v57 (13 Oct): cello track removed (Rado removed it). CODA: old wall-of-sound piano replaced by the bright ballad piano (stages 1-2 on the 1/&2/4/&4 rhythm, sus hammer, 5-6 lift, anticipation); stage 3 the pianist joins the solo - coda bars 17-20 a diatonic third below the solo, bars 21-24 an octave below with the third (RH chords step aside, LH keeps the harmony); final D chord with the last solo note. Muted strat in coda alternates A1/A2/A3/A1 patterns per 4-bar phrase (bars 9-24).
+v58 (13 Oct): coda strat in all coda bars 1-24: bars 1-8 A1 pattern, 9-16 A2, 17-24 A3. Coda piano louder (~+2.5 dB, avg vel ~90). Piano bars 17-24 redone: full ballad comping to bar 21 with short piano ANSWERS in the guitar long notes (bars 17, 19, 20, 21 - echoes of the guitar), bar 22 a third below the solo, bars 23-24 an octave below with the third, chords step aside/stop in time where the piano sings.
+FINAL (13 Oct): v58 is the finished arrangement. In FL Studio Mobile Rado split the piano into main + coda tracks and raised the coda piano +5 dB; muted Strat sound; cello track removed.
+MASTER (13 Oct): first FL export of v58 clipped hard (-4.1 LUFS, 9% of samples at full scale). Rado re-exported with the master lowered (clean, -12.5 LUFS). Mastered from that export: gentle glue compression, +2 dB air shelf at 8 kHz, small 2.8 kHz presence lift, clean limiter, section levels rebalanced so the B2 and coda build is kept -> "Our Summer v58 - master" (-10.3 LUFS, true peak -1.5 dBFS, no clipping). A hotter -8.6 LUFS version was also tried; Rado and Asya chose the -10.3 LUFS master as FINAL.
+TITLE (13 Oct): "Summer in the Autumn" chosen as the song title (Bulgarian: "Лято през есента"). Cover idea: the lake-pier picture (couple on the jetty, sunflowers + falling leaves, sailboat - echoes the A1 lake picture).
+COVER (13-14 Oct): the autumn-walk picture chosen as the cover instead (square crop for SoundCloud, wide for YouTube/Facebook). 10 s Facebook story made from it with the opening of the master.

@@ -2,7 +2,7 @@
 
 **Summer in the Autumn** (Лято през есента): music, arrangement, MIDI files, lyrics, audio, artwork and the generator script in this repository.
 
-© 2026 Rado (music, arrangement, A-section lyrics) and Asya Gankova (B1 lyrics, vocals).
+© 2026 Rado (music, arrangement, lyrics) and Asya Gankova (B1 rap lyrics, vocals).
 
 Licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
 

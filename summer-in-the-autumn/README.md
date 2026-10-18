@@ -19,9 +19,9 @@ It began as one short phrase Rado played on acoustic guitar and grew, version by
 | Time | Section | What happens |
 |---|---|---|
 | 0:00 | A1 | Bass walk-up A–B–C# into the guitar melody; ballad piano, muted Strat |
-| 0:31 | B1 | The "thunder": heavier low end, Bach-style piano arpeggios (Asya's rap goes here) |
+| 0:31 | B1 | The "thunder": heavier low end, Bach-style piano arpeggios. "Ех, училище, приятели, мечти…" |
 | 0:59 | A2 | "Пак ще се срещнем": the meeting again, straight-8th Strat pulse |
-| 1:31 | B2 | The biggest thunder; the most low end in the song |
+| 1:31 | B2 | The biggest thunder; the most low end in the song. "Първи наш дом, нов живот…" |
 | 1:59 | A3 | Autumn: the guitar duet, octave-doubled piano |
 | 2:31 | Coda | "Лято, лято е... Есен, есен е": solo guitar; the piano joins in, answers and finally plays with it; the brightest, warmest part |
 
@@ -33,7 +33,7 @@ It began as one short phrase Rado played on acoustic guitar and grew, version by
 | `midi/milestones/` | Key stages: cleaned guitar transcription (v8), first full arrangement (v12), first band version, v47 (with cello and the rap guide) |
 | `generator/generate.py` | Builds the final MIDI from the original guitar take. Pure Python 3, no packages |
 | `audio/summer-in-the-autumn-master.flac` | Final master: −10.3 LUFS, true peak −1.5 dBFS |
-| `lyrics/` | Lyrics in Bulgarian and English; rhythm guide for the B1 rap |
+| `lyrics/` | Lyrics in Bulgarian and English (including the B1 rap version); rhythm guide for the rap |
 | `video/prompts.txt` | Every image and video prompt used for the story video, plus the style checklist |
 | `art/` | Cover (square for SoundCloud, wide for YouTube) |
 | `CHANGELOG.txt` | Version log from v40 to the final master |
@@ -51,7 +51,7 @@ In FL Studio Mobile the final mix splits the piano into a main track and a coda 
 ## Credits
 
 - **Music:** composed and performed by Rado (acoustic guitar). The arrangement was developed with Claude (Anthropic) over many versions.
-- **Lyrics:** Rado (A sections), Asya Gankova (B1 rap)
+- **Lyrics:** Rado (A, B1 and B2 sections); B1 rap version by Asya Gankova
 - **Vocals:** Asya Gankova (vocal version in progress)
 - **Art:** AI-assisted illustrations (Copilot, Gemini)
 

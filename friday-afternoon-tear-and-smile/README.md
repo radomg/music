@@ -1,0 +1,71 @@
+# Friday Afternoon – Tear and Smile
+
+*Dedicated to my dear friend Nikolay Mladenov, who played Tárrega's "Lágrima" for me for the
+first time and planted in me a love for the classical guitar.*
+
+An instrumental piece for four guitars by **Rado** (November 2026) – a small variation on
+the tear. **"Lágrima" ("teardrop") by Francisco Tárrega is its main inspiration**: the piece has
+its own melody and harmony, but carries Lágrima's spirit – sighing, falling lines under the
+picked theme, a falling figure in thirds that opens the coda, and the journey from
+gentle melancholy to a more dramatic, searching mood. The *smile* is the 60s side:
+fingerpicking, blue notes, twangy country-waltz licks. It ends on an unresolved chord.
+
+![cover](friday_afternoon_tear_and_smile_cover.jpg)
+
+## Files
+
+| File | What it is |
+|---|---|
+| `friday_afternoon_tear_and_smile.flac` | **the final mix** (released 60s version, lossless) |
+| `friday_afternoon_tear_and_smile.mid` | the arrangement – 4 guitar tracks |
+| `generate.py` | regenerates the MIDI, Python 3 standard library only: `python3 generate.py` |
+| `friday_afternoon_tear_and_smile_cover.jpg` | cover, 3000×3000 |
+| `tools/repair.py` | prepares an FL Studio export: rebuilds clipped peaks, headroom, re-centres |
+| `tools/dark60s_remix.py` | the released sound: tape varispeed −1 semitone, dark tone, saturation, echo chamber, loudness |
+| `tools/master.py` | alternative plain master (original key, brighter) |
+| `AI_INSTRUCTIONS.md` | how an AI can rebuild, check, change and mix this piece |
+| `PROMPTS.md` | transcript of the prompts the piece was built from |
+
+Final mix from an FL Studio Mobile export (tools need numpy + scipy):
+
+```
+python3 tools/repair.py export.wav repaired.wav 1.4
+python3 tools/dark60s_remix.py repaired.wav final.wav
+```
+
+## The music
+
+- **Meter / tempo:** 3/4 at 90 BPM; hook bars in 2/4. Released version: tape slowed one semitone → F minor, ~85 BPM.
+- **A (picked):** F#m | Amaj9 | F#m | Amaj9 | Gmaj9 | A | Gmaj9 | A – Rado's figure: root, dip, root, long note on 2-and, pickup on 3-and.
+- **B (strummed):** Bm | Em | A7 | D | Bm | F#m | G#7 | C#7-hook (B2: Em7, D7, F#7, G#m7b5).
+- **C#7 hook (2/4):** C# G# C# B(long) E→E# → F# – the blue E hammered onto E#.
+- **A → B:** F#7 on the last 3-and of A (A#2 + E4 over F#4).
+
+### Structure (73 bars)
+
+| Bars | Section | Guitar 1 (acoustic) | Guitar 2 (low strings) | Guitar 3 (solo, soft Strat) | Guitar 4 (electric) |
+|---|---|---|---|---|---|
+| 1 | Intro hook (2/4) | C#7 hook | – | hook, octave up | – |
+| 2–9 | A1 | arpeggio + counter melody | singing riff, anticipations | doubles G1 an octave up, a hair ahead | – |
+| 10–17 | A2 | strum-on-1 + arpeggio, then counter | riff | rising figure, high falling figure | falling quarter-note lines, release "sighs", vibrato at phrase ends |
+| 18–25 | B1 | boom-chick + damped strums, C#7 hook | driving 8ths + 16th runs | melodic solo, bends, blue notes | bass rhythm, high, blue hammer-ons |
+| 26–33 | A3 | arpeggio + high double stops + counter | riff + ornaments | the hook melody | falling lines, a lift at each phrase end, bend + releases |
+| 34–41 | A4 | strum-on-1 + arpeggio | riff | hook varied: 16th runs, bends to C#6 | sparse falling half notes with vibrato and releases |
+| 42–49 | B2 | as B1 (Em7, D7, F#7, G#m7b5) | faster drive | intense solo, hammer-ons | bass rhythm, high |
+| 50–69 | Coda (F#m \| Amaj9 ×10) | dreamy → strum → rushing 16ths → hard strums | riff → ever harder drive | Lágrima-like falling 3rds, hook ×2, climbing solo | doubles the solo: octave lower (50–61), unison and softer in the build (62–69) |
+| 70–71 | Riff | F#m strum, C#7 on 1 and 2-and | drive | twangy country-waltz riff | the riff, octave lower |
+| 72 | Outro hook (2/4) | C#7 hook, hard | hook drive | hook two octaves up | hook, octave lower (three octaves with G1 and G3) |
+| 73 | End | C#7#9, left unresolved | C# | C#6 with vibrato | C#5 with its own vibrato |
+
+FL Studio Mobile notes: the MIDI holds time-signature changes (2/4 bars) and whole-tone pitch
+bends on Guitar 3 (B1, A parts, coda) and on Guitar 4 (A parts, coda end) – set both pitch-bend
+ranges to ±2 semitones. Mix that worked: master ≈ −5 dB, Guitar 1 near centre,
+Guitar 2 slightly right, Guitar 3 right, Guitar 4 left, solo guitars kept under the acoustics.
+
+## Credits & license
+
+Music written and arranged by Rado; the arrangement was developed in conversation with
+Claude (Anthropic) – see `PROMPTS.md`. Produced in FL Studio Mobile. Inspired by
+Francisco Tárrega's "Lágrima" (public domain).
+
+Licensed under CC BY-SA 4.0.

@@ -1,7 +1,7 @@
 # Friday Afternoon – Tear and Smile: transcript of prompts
 
 Rado's prompts, in order and as written (typos kept), from the conversation in which the
-piece was arranged with Claude, 26–30 November 2026. Uploaded files are noted in [brackets].
+piece was arranged with Claude, 26 November – 1 December 2026. Uploaded files are noted in [brackets].
 
 ## 1. The progression
 
@@ -199,3 +199,40 @@ piece was arranged with Claude, 26–30 November 2026. Uploaded files are noted 
 111. [WAV export] Can you make 60s mix
 112. This is extremely good now!!!
 113. Can we finish git hub job
+114. Can you find the commands that do all the strps
+115. It should in the history I forgot where the root is
+116. So lest forget this session😀
+     Thank you!!!!
+
+## 11. A4 → B2, the coda doubling and v4
+
+117. I am thinking of some improvements,
+     1. The transition between A4 and B2 is not that strong as transition between A2 and B1, the main reason is that we have moody A2 part followed by sparkling B1, we need something similar between A4 and B2.
+     A. Remove A4 😀
+     B. Swap A4 and A3 - A3 is much closer to A2
+     C. Start B2 1 octave lower
+     BTW A4 is a bit repetitive
+     2.Coda - the first 4 figures of the coda are also very repetitive I think we can improve them by altering 4th guitar, imagina that this is John he never plays the same phrase twice, let guitar 3 be steady, but let guitar 4 be edgy variationg, also it can play 1 octave lower up until final 8 or 4 crescendo bars
+     What do you think
+118. Can you suggest something for A4 B2 transition
+119. Try your suggestions skip extras
+120. I do not understand new A4it leads now where can you use last 4 bars from A2 instead.
+     I do not like the repetivnes of the coda let's second phrase be different from the first one a note is enough. I do hear John's edgy guitar at all
+121. [WAV export] Can you make 60six so I can compare better
+122. Guitar 4 in coda is very distracting, I ment to play in unison like in nowhere man or twist and shaut, but with some little differences so you hear something interesting but only if you listen very care5yoy understand that there are two guitars.
+     By variations I ment the second descending repetion to end up instead of down something like this.
+     For B parts can you make guitar 4 to play 1 octave lower? Will this work?
+     Current version is very baroque but we lost original drive
+123. Guitar 4 in the coda is out of tune in several places
+124. [WAV export] Can you make 60s mix
+125. But you lost the variations in the coda, right?
+126. Oh, I ment last note, also I can not hear accustic guitars at all
+127. But you broke the variations in the coda again
+128. But why they disappeared
+129. Ohh
+130. Do we have some variations in 55
+131. Yes please
+132. [WAV export] It looks like that we do not understand eachother 😀 but I like it, it is probably better like this. Make the 60s mix
+133. Yes, accustic guitars sound much prominent now and strumming in the coda is great.
+     A4 to B2 transition is real win and lowering 4th guitar returned B parts to more dark not so baroque style. Repetitions in the coda are still there, but twist and shout guitar "solo" is also repetitive, which sometimes makes the music stronger
+134. Yea please and send me instructions what to do

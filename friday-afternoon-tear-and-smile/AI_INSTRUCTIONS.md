@@ -30,15 +30,24 @@ rules that the composer (Rado) set while the piece was built – see `PROMPTS.md
 - Guitar 4 (electric, Gilmour-like): in A it plays **mostly falling** lines, one note at a time –
   A2 in quarters, A3 alternating falls with a lift at each phrase end, A4 sparse half notes under
   Guitar 3's runs. Ornaments: upward vibrato, whole-tone bends, pre-bend releases (sound a tone
-  higher, fall to the written note – both notes chord tones). In B: the bass rhythm an octave or
-  two higher with blue notes. From the coda on it doubles Guitar 3 "like John and George on one
-  solo": octave lower in bars 50–61, the riff, the outro hook and the last note; unison in the build
-  (62–69) at lower velocity. It humanises separately, plays a bit shorter and softer, uses its own
-  slower vibrato, and hammers on where Guitar 3 bends (two bends never agree).
+  higher, fall to the written note – both notes chord tones). In B: the bass rhythm one octave above
+  Guitar 2, kept soft (it sits on Guitar 1's strum); the blue hammer-ons stay an octave higher, since
+  a m2 below would grind on Guitar 1's 3rd. In the coda it doubles Guitar 3 in **unison**, like the
+  twin guitars of "Nowhere Man" – you should only notice two players when you listen closely: own
+  humanising, slightly shorter and much softer notes (about half of Guitar 3's velocity), top note
+  only where Guitar 3 plays 3rds, **no pitch bends and no vibrato** (two vibratos or a bend against
+  a straight note sound out of tune); where Guitar 3 bends it joins on the target once the bend is up.
+  Riff, outro hook and last note: an octave lower (the hook then sounds in three octaves).
+- A4 ends with A2's last four bars (all guitars, A2's levels), so A4 → B2 moves from calm to
+  sparkle exactly like A2 → B1.
+- Coda repetitions are intentional ("Twist and Shout" strength); each repeated phrase ends one
+  note higher than its first statement: bar 53 (B5 → C#6) and bar 59 (B4 → E5).
 - Things that were tried and rejected: boom-chick strumming in the coda, hooks between A and A
   or A and B, a busy "do-everything" fourth guitar, bass lines without melodic value,
   copying the bass rhythm in the solo guitar in B, 2/4 bars inside the A sections,
-  rising sweeps and high notes (G#4–A4) for Guitar 4 in A4 – they fight the solo.
+  rising sweeps and high notes (G#4–A4) for Guitar 4 in A4 – they fight the solo,
+  a fading "valley" for A4's second half (led nowhere), an independent, ever-varying Guitar 4 in the
+  coda ("John" – too distracting), Guitar 4 vibrato or bends in unison with Guitar 3 (out of tune).
 
 ## 3. MIDI rules (Rado's rules)
 
@@ -71,7 +80,8 @@ Parse the written `.mid` (all tracks, all channels) and check:
 Measure the export per section (RMS, peak, L–R balance, 100–700 Hz "body" vs 1.5–6 kHz "top").
 Lessons from this piece:
 - exports clipped when the 4th guitar was added → master volume ≈ −5 dB in FL;
-- unison doubling adds up hard on peaks: Guitar 4 is ~25 % softer in the unison build (62–69);
+- unison doubling adds up hard on peaks and hides the acoustics: Guitar 4 stays about half of
+  Guitar 3's velocity in the coda and soft in B – then the acoustic strumming comes through;
 - the mix leans ~1.4 dB left (Guitar 1) → re-centre (`repair.py ... 1.4`);
 - the solo guitars must not shadow the acoustic rhythm guitars – keep their top band ~1–2 dB down;
 - FL exports are boxy (150–500 Hz) and dull above 2 kHz.

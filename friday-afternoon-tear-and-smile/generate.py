@@ -8,8 +8,8 @@ Four tracks:
   Guitar 1  acoustic - picked A theme, strummed B, C#7 hooks
   Guitar 2  acoustic, low E-A-D strings - riff with anticipations in A, driving bass in B
   Guitar 3  solo electric (soft Strat) - hook melody, B solos, coda solo, riff (pitch bends on ch 3)
-  Guitar 4  electric (Gilmour) - falling ornamented lines in A2-A4, high bass-rhythm part in B,
-            doubles the solo from the coda to the end (pitch bends on ch 4)
+  Guitar 4  electric (Gilmour) - falling ornamented lines in A2-A4, bass rhythm an octave above
+            guitar 2 in B, soft unison double of the solo in the coda (pitch bends on ch 4)
 3/4 at 90 BPM with 2/4 hook bars.  See AI_INSTRUCTIONS.md for the rules behind it.
 """
 import struct
@@ -138,7 +138,11 @@ mark('A1'); sectionA(bar,'A1'); bar+=8
 mark('A2'); sectionA(bar,'A2'); bar+=8
 mark('B1'); sectionB(bar,B1+['C#7']); bar+=8
 mark('A3'); sectionA(bar,'A3'); bar+=8
-mark('A4'); [a4_bar(bar+b,b) for b in range(8)]; bar+=8
+mark('A4')                                         # first half: strum-on-1; second half = A2's second half
+for b in range(8):
+    if b<4: a4_bar(bar+b,b)
+    else:   picked(bar+b,A[b],'acc'); counter(bar+b,b)
+bar+=8
 mark('B2'); sectionB(bar,B2+['C#7']); bar+=8
 mark('Coda')
 ROLL=[["F#3","C#3","F#3","A3","C#4","A3"],["E3","C#3","E3","B3","G#3","B3"]]   # the A figure as rushing 16ths
@@ -267,6 +271,8 @@ dreamA(st['A2'],to_b=True,fresh=False,scale=1.05)
 for b,c in enumerate(B1): driveB(st['B1']+b,c,fast=True)
 hookB(st['B1']+7)
 dreamA(st['A3'],ornament=True,scale=1.1); dreamA(st['A4'],to_b=True,fresh=False,scale=1.15)
+for n in BASS:                                      # A4 second half at A2's level
+    if (st['A4']+4)*BAR<=n[0]<(st['A4']+8)*BAR: n[3]=max(1,int(n[3]*1.05/1.15))
 for b,c in enumerate(B2): driveB(st['B2']+b,c,fast=True)
 hookB(st['B2']+7)
 CT['F#m']=("F#2","A2","C#3",None); CT['Amaj9']=("A2","C#3","E3","G#3")
@@ -351,8 +357,9 @@ LAG2=[[("C#5",1,None),("E5",1,None),("G#5",1,None)],  [("G#5",2,'bend'),("E5",1,
       [("C#5",1,None),("E5",1,None),("F#5",1,None)],  [("G#5",2,'vib'),("C#6",1,None)],
       [("B5",1,'bend'),("A5",1,None),("E5",1,None)],  [("B5",1,None),("A5",1,None),("E5",1,None)],
       [("A5",1,None),("F#5",1,None),("C#5",1,None)],  [("D5",2,'vib'),("F#4",1,None)]]
-def lag2(bar0,level):
+def lag2(bar0,level,ks=range(8)):
     for k,bar in enumerate(LAG2):
+        if k not in ks: continue
         t=(bar0+k)*BAR
         for j,(n,beats,orn) in enumerate(bar):
             v=level*(0.86+0.14*min(k*3+j,11)/11) if k<4 else level*(1.0-0.14*(k-4)/3)
@@ -411,7 +418,7 @@ def melody(bar0,spec,base):
             else: g3(t,ln-10,n,v,orn or None)
             t+=ln
 melody(st['A3'],HOOK_A3,88)
-melody(st['A4'],HOOK_A4,100)
+melody(st['A4'],HOOK_A4[:4],100); lag2(st['A4'],72,range(4,8))   # A4 ends like A2
 def g3_hook(bar,scale=1.0):         # the C#7 hook, an octave above guitar 1
     t0=bar*BAR
     for t,ln,n,v in [(0,225,"C#4",96),(120,110,"G#3",72),(240,110,"C#4",78),(360,345,"B4",104),(600,112,"E4",94),(720,235,"F4",90)]:
@@ -431,6 +438,7 @@ LAG56=[[(("C#6","A5"),2),(("E5",),2),(("B5","G#5"),2),(("E5",),2),(("A5","F#5"),
 for k in range(4):
     t=(st['Coda']+k)*BAR; base=66 if k<2 else 74
     for j,(ns,l) in enumerate(LAG56[k%2]):
+        if k==3 and ns==("B5",): ns=("C#6",)          # second phrase: its last note goes up (B5 -> C#6)
         v=base*(1.0 if len(ns)==2 else 0.82)
         g3(t,l*120-10,ns[0],v)
         if len(ns)==2: SOLO.append([t+6,t+l*120-10,m(ns[1]),int(v*0.82)])
@@ -441,6 +449,7 @@ for r in (1,2):
         t=(st['Coda']+4*r+k)*BAR
         for (n,l,f) in HOOK_MEL[k]:
             ln=l*120; v=base*f
+            if r==2 and k==1 and n=="B4": n="E5"         # second sigh: last note goes up instead of down
             g3(t,ln-10,n,v,'vib' if (l>=4 and r==1) else None)
             if r==2 and l>=4 and DBL.get(n): SOLO.append([t+5,t+ln-10,m(DBL[n]),int(min(124,v*0.8))])
             t+=ln
@@ -544,10 +553,10 @@ LINE4={'A2':[[("E4",1),("C#4",1),("A3",1)],                 # F#m   falling
              [("E4",1),("B3",2,'vib')],                     # E6
              [("E4",2,'rel'),("C#4",1)],                    # F#m   F#->E release
              [("B3",1),("G#3",2,'vib')],                    # E6
-             [("D4",2,'vib'),("B3",1)],                     # Gmaj9
-             [("E4",2,'rel'),("D4",1)],                     # A     F#->E release
-             [("B3",1),("A3",2,'vib')],                     # Gmaj9
-             [("D4",1),("A3",1),("F#3",1)]]}                # D -> F#7
+             [("F#4",1),("D4",1),("B3",1)],                 # = A2 bars 5-8
+             [("A3",2,'rel'),("F#3",1)],
+             [("D4",1),("B3",1),("A3",1)],
+             [("F#3",3,'vib')]]}
 LEVEL4={'A2':60,'A3':64,'A4':64}
 def g4B(bar,c,level):
     r,t3,f,s7=HI[c]
@@ -556,9 +565,10 @@ def g4B(bar,c,level):
     t0=bar*BAR
     for i,(t,n,a) in enumerate(pat):
         nxt=pat[i+1][0] if i+1<len(pat) else BAR
-        HARM.append([t0+t,t0+t+int((nxt-t)*0.6),m(n),int(level*a)])
-for b,c in enumerate(B1): g4B(st['B1']+b,c,66)
-for b,c in enumerate(B2): g4B(st['B2']+b,c,72)
+        blue=(c in BLUE and c not in ('G#7','F#7') and i in (4,5))      # the blue hammer-on stays up (a m2 below would grind on guitar 1's 3rd)
+        HARM.append([t0+t,t0+t+int((nxt-t)*0.6),m(n)-(0 if blue else 12),int(level*a)])   # an octave lower: locks with guitar 2's drive
+for b,c in enumerate(B1): g4B(st['B1']+b,c,56)          # low octave sits on guitar 1's strum: keep it under
+for b,c in enumerate(B2): g4B(st['B2']+b,c,60)
 BENDS4=[]
 for sec,line in LINE4.items():
     for k,bar in enumerate(line):
@@ -567,7 +577,7 @@ for sec,line in LINE4.items():
             n,q=it[0],it[1]; orn=it[2] if len(it)>2 else None
             ln=int(q*480)-12
             p=m(n)-(2 if orn=='bend' else 0)
-            v=int(LEVEL4[sec]*(1.08 if j==0 else 0.94)*(1.06 if orn else 1.0))
+            v=int((60 if (sec=='A4' and k>=4) else LEVEL4[sec])*(1.08 if j==0 else 0.94)*(1.06 if orn else 1.0))
             nn=[t,t+ln,p,v]; HARM.append(nn)
             if orn: BENDS4.append((nn,{'bend':'up','vib':'vib','rel':'rel'}[orn]))
             t+=int(q*480)
@@ -579,13 +589,15 @@ KIND3={id(n):k for n,k in BENDS}
 c0=st['Coda']*BAR
 for n in sorted([x for x in SOLO if x[0]>=c0-40],key=lambda x:x[0]):
     bar=(n[0]+40)//BAR
-    sh=-12 if (bar<st['Coda']+12 or bar>=st['Riff']) else 0
+    sh=-12 if bar>=st['Riff'] else 0
+    if bar<st['Riff'] and any(x is not n and abs(x[0]-n[0])<15 and x[2]>n[2] for x in SOLO): continue
     k=KIND3.get(id(n)); ln=n[1]-n[0]
-    v=int(n[3]*(0.66 if st['Coda']+12<=bar<st['Riff'] else 0.88)); p=n[2]+sh   # unison build: softer
-    if k=='up':                                    # bend -> hammer-on from the same lower note
-        HARM.append([n[0],n[0]+70,p,int(v*0.85)]); HARM.append([n[0]+70,n[0]+max(140,int(ln*0.9)),p+2,v]); continue
+    v=int(n[3]*(0.56 if bar<st['Coda']+12 else 0.50 if bar<st['Riff'] else 0.88)); p=n[2]+sh   # unison: well under guitar 3, so the acoustics stay audible
+    if k=='up':                                    # guitar 3 bends: guitar 4 waits and joins on the target once the bend is up
+        if ln>320: HARM.append([n[0]+230,n[0]+max(300,int(ln*0.9)),p+2,v])
+        continue
     c=[n[0],n[0]+max(60,int(ln*0.9)),p,v]; HARM.append(c)
-    if k=='vib' and not any(x is not n and x[0]<n[1] and n[0]<x[1] for x in SOLO):
+    if k=='vib' and sh and not any(x is not n and x[0]<n[1] and n[0]<x[1] for x in SOLO):   # no vibrato in unison: two vibratos beat out of tune
         BENDS4.append((c,'vib'))
 # ---- last bar of every A section -> 2/4: same events, eighth grid squeezed to sixteenths
 A_LAST=[]

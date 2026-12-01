@@ -48,17 +48,17 @@ python3 tools/dark60s_remix.py repaired.wav final.wav
 | 1 | Intro hook (2/4) | C#7 hook | – | hook, octave up | – |
 | 2–9 | A1 | arpeggio + counter melody | singing riff, anticipations | doubles G1 an octave up, a hair ahead | – |
 | 10–17 | A2 | strum-on-1 + arpeggio, then counter | riff | rising figure, high falling figure | falling quarter-note lines, release "sighs", vibrato at phrase ends |
-| 18–25 | B1 | boom-chick + damped strums, C#7 hook | driving 8ths + 16th runs | melodic solo, bends, blue notes | bass rhythm, high, blue hammer-ons |
+| 18–25 | B1 | boom-chick + damped strums, C#7 hook | driving 8ths + 16th runs | melodic solo, bends, blue notes | bass rhythm an octave above G2, blue hammer-ons up high |
 | 26–33 | A3 | arpeggio + high double stops + counter | riff + ornaments | the hook melody | falling lines, a lift at each phrase end, bend + releases |
-| 34–41 | A4 | strum-on-1 + arpeggio | riff | hook varied: 16th runs, bends to C#6 | sparse falling half notes with vibrato and releases |
-| 42–49 | B2 | as B1 (Em7, D7, F#7, G#m7b5) | faster drive | intense solo, hammer-ons | bass rhythm, high |
-| 50–69 | Coda (F#m \| Amaj9 ×10) | dreamy → strum → rushing 16ths → hard strums | riff → ever harder drive | Lágrima-like falling 3rds, hook ×2, climbing solo | doubles the solo: octave lower (50–61), unison and softer in the build (62–69) |
+| 34–41 | A4 | strum-on-1 + arpeggio; bars 38–41 = A2's ending | riff | 16th-run hook (34–37), then A2's falling figure | falling half notes, then A2's ending |
+| 42–49 | B2 | as B1 (Em7, D7, F#7, G#m7b5) | faster drive | intense solo, hammer-ons | bass rhythm an octave above G2 |
+| 50–69 | Coda (F#m \| Amaj9 ×10) | dreamy → strum → rushing 16ths → hard strums | riff → ever harder drive | Lágrima-like falling 3rds, hook ×2 (each repeat ends a note higher: bars 53, 59), climbing solo | doubles the solo in unison, softly, top notes only, no bends |
 | 70–71 | Riff | F#m strum, C#7 on 1 and 2-and | drive | twangy country-waltz riff | the riff, octave lower |
 | 72 | Outro hook (2/4) | C#7 hook, hard | hook drive | hook two octaves up | hook, octave lower (three octaves with G1 and G3) |
 | 73 | End | C#7#9, left unresolved | C# | C#6 with vibrato | C#5 with its own vibrato |
 
 FL Studio Mobile notes: the MIDI holds time-signature changes (2/4 bars) and whole-tone pitch
-bends on Guitar 3 (B1, A parts, coda) and on Guitar 4 (A parts, coda end) – set both pitch-bend
+bends on Guitar 3 (B1, A parts, coda) and on Guitar 4 (A parts, last note) – set both pitch-bend
 ranges to ±2 semitones. Mix that worked: master ≈ −5 dB, Guitar 1 near centre,
 Guitar 2 slightly right, Guitar 3 right, Guitar 4 left, solo guitars kept under the acoustics.
 

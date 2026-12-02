@@ -16,9 +16,19 @@ rules that the composer (Rado) set while the piece was built – see `PROMPTS.md
 
 ## 2. Musical facts (do not change without being asked)
 
-- 3/4, 90 BPM in the MIDI. Hook bars are **2/4** (intro, end of B1, end of B2, outro);
+- 3/4, 90 BPM in the MIDI (tempo meta 666666 µs – 666667 shows as "89" in FL Mobile, which
+  truncates). The file opens with a **1/8 pickup bar** for the intro strum (`PRE` in `generate.py`).
+  Hook bars are **2/4** (intro, end of B1, end of B2, outro);
   A→A and A→B joins stay in 3/4 (2/4 there "kills the flow"); no extra hook bars between sections.
 - Form: Intro hook | A1 A2 | B1 | A3 A4 | B2 | Coda (20 bars) | Riff (2) | Outro hook | End.
+- **Bar numbers:** FL Studio Mobile displays a 4/4 grid. When Rado names a bar (and beat), convert
+  it from the 4/4 grid to the 3/4 bars (tick = (bar−1)·1920 + beat offset, minus the pickup) and
+  confirm what note is there before changing anything – this caused several misunderstandings.
+- Intro: Guitar 2 plays **one** aggressive raked C#7 strum (G#2 C#3 G#3 B3 C#4 G#4, no 3rd) that
+  starts a 16th before the hook and rings under it. More strums inside the intro were rejected.
+- B2 is darker than B1: Guitar 1's strums leave out the top string, Guitar 3 plays bars 42–45 an
+  octave lower – louder, pushed ahead and chopped so it still cuts through – and climbs back up
+  from bar 46 into the coda.
 - A harmony as Rado hears it: **F#m | Amaj9 | F#m | Amaj9 | Gmaj9 | A | Gmaj9 | A** – bars 2/4 are
   rootless Amaj9, bars 5/7 rootless Gmaj9. Never put G or A natural where they rub against the
   F# / G# that are sounding.
@@ -40,8 +50,12 @@ rules that the composer (Rado) set while the piece was built – see `PROMPTS.md
   Riff, outro hook and last note: an octave lower (the hook then sounds in three octaves).
 - A4 ends with A2's last four bars (all guitars, A2's levels), so A4 → B2 moves from calm to
   sparkle exactly like A2 → B1.
+- Guitar 4 enters A1 in its third bar with long falling notes, softer than in A2, never doubling
+  Guitar 1's counter melody.
 - Coda repetitions are intentional ("Twist and Shout" strength); each repeated phrase ends one
-  note higher than its first statement: bar 53 (B5 → C#6) and bar 59 (B4 → E5).
+  note higher than its first statement: bar 53 (held 3rd B5/G#5 instead of G#5/E5, last note
+  C#6 instead of B5), bar 57 (long note A5 instead of B5 – Guitar 1's top G#4 there becomes E4
+  so it doesn't rub) and bar 59 (B4 → E5).
 - Things that were tried and rejected: boom-chick strumming in the coda, hooks between A and A
   or A and B, a busy "do-everything" fourth guitar, bass lines without melodic value,
   copying the bass rhythm in the solo guitar in B, 2/4 bars inside the A sections,
@@ -82,7 +96,9 @@ Lessons from this piece:
 - exports clipped when the 4th guitar was added → master volume ≈ −5 dB in FL;
 - unison doubling adds up hard on peaks and hides the acoustics: Guitar 4 stays about half of
   Guitar 3's velocity in the coda and soft in B – then the acoustic strumming comes through;
-- the mix leans ~1.4 dB left (Guitar 1) → re-centre (`repair.py ... 1.4`);
+- the mix leans ~1.1 dB left (Guitar 1) → re-centre (`repair.py ... 1.1`);
+- a solo moved an octave lower disappears into the acoustics – compensate with velocity, push
+  and shorter notes (or a little 2–3 kHz in FL);
 - the solo guitars must not shadow the acoustic rhythm guitars – keep their top band ~1–2 dB down;
 - FL exports are boxy (150–500 Hz) and dull above 2 kHz.
 

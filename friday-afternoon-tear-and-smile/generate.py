@@ -6,9 +6,10 @@ Python 3, standard library only.  Run:  python3 generate.py
 
 Four tracks:
   Guitar 1  acoustic - picked A theme, strummed B, C#7 hooks
-  Guitar 2  acoustic, low E-A-D strings - riff with anticipations in A, driving bass in B
+  Guitar 2  acoustic, low E-A-D strings - intro strum (8th pickup), riff with anticipations in A,
+            driving bass in B
   Guitar 3  solo electric (soft Strat) - hook melody, B solos, coda solo, riff (pitch bends on ch 3)
-  Guitar 4  electric (Gilmour) - falling ornamented lines in A2-A4, bass rhythm an octave above
+  Guitar 4  electric (Gilmour) - falling ornamented lines in A1-A4, bass rhythm an octave above
             guitar 2 in B, soft unison double of the solo in the coda (pitch bends on ch 4)
 3/4 at 90 BPM with 2/4 hook bars.  See AI_INSTRUCTIONS.md for the rules behind it.
 """
@@ -87,8 +88,10 @@ V={'Bm':["B2","F#3","B3","D4","F#4"],
    'G#m7b5':["G#2","D3","F#3","B3","D4"],
    'Amaj9':["A2","E3","B3","C#4","G#4"]}
 STR=[(480,'D',66),(720,'U',48),(960,'D',62),(1200,'U',46)]
-def strummed(bar,c,scale=1.0):
-    t0=bar*BAR; v=[m(x) for x in V[c]]; hi=set(v[-3:])
+def strummed(bar,c,scale=1.0,dark=False):
+    t0=bar*BAR; v=[m(x) for x in V[c]]
+    if dark: v=v[:-1]                                  # B2: top string left out - darker strums
+    hi=set(v[-3:])
     note(t0,t0+BAR-10,v[0],86*scale); note(t0+240,t0+470,v[1],70*scale)
     for k,(t,d,vv) in enumerate(STR):
         nxt=t0+(STR[k+1][0] if k+1<len(STR) else BAR)-10
@@ -96,8 +99,8 @@ def strummed(bar,c,scale=1.0):
         for i,p in enumerate(top):
             st=t0+t+i*12; end=min(nxt,st+160) if p in hi else nxt
             note(st,end,p,(vv-i*2 if d=='U' else vv+i)*scale)
-def sectionB(bar0,chords):
-    for b,c in enumerate(chords[:7]): strummed(bar0+b,c)
+def sectionB(bar0,chords,dark=False):
+    for b,c in enumerate(chords[:7]): strummed(bar0+b,c,dark=dark)
     hook(bar0+7)
 
 def intro(bar):
@@ -143,7 +146,7 @@ for b in range(8):
     if b<4: a4_bar(bar+b,b)
     else:   picked(bar+b,A[b],'acc'); counter(bar+b,b)
 bar+=8
-mark('B2'); sectionB(bar,B2+['C#7']); bar+=8
+mark('B2'); sectionB(bar,B2+['C#7'],dark=True); bar+=8
 mark('Coda')
 ROLL=[["F#3","C#3","F#3","A3","C#4","A3"],["E3","C#3","E3","B3","G#3","B3"]]   # the A figure as rushing 16ths
 def roll_bar(bar,j,level,stab=False):
@@ -289,7 +292,6 @@ for j,c in enumerate(['F#m','C#7']):
     n0=len(BASS); driveB(st['Riff']+j,c,fast=False)
     for nn in BASS[n0:]: nn[3]=min(124,int(nn[3]*1.3))
 hookB(st['Outro hook'],1.1)
-bn(st['End'],0,"C#3",2*BAR,104)
 assert all(40<=n[2]<=57 for n in BASS), "bass out of E-A-D string range"
 
 # ================= GUITAR 3: gentle solo over the coda (original, in a Tarrega-like spirit) =================
@@ -439,6 +441,7 @@ for k in range(4):
     t=(st['Coda']+k)*BAR; base=66 if k<2 else 74
     for j,(ns,l) in enumerate(LAG56[k%2]):
         if k==3 and ns==("B5",): ns=("C#6",)          # second phrase: its last note goes up (B5 -> C#6)
+        if k==3 and j==0: ns=("B5","G#5")             # ... and its held 3rd goes up (G#5/E5 -> B5/G#5)
         v=base*(1.0 if len(ns)==2 else 0.82)
         g3(t,l*120-10,ns[0],v)
         if len(ns)==2: SOLO.append([t+6,t+l*120-10,m(ns[1]),int(v*0.82)])
@@ -450,6 +453,7 @@ for r in (1,2):
         for (n,l,f) in HOOK_MEL[k]:
             ln=l*120; v=base*f
             if r==2 and k==1 and n=="B4": n="E5"         # second sigh: last note goes up instead of down
+            if r==1 and k==3 and n=="B5": n="A5"         # long note after the C#6 peak falls a 3rd, not a step
             g3(t,ln-10,n,v,'vib' if (l>=4 and r==1) else None)
             if r==2 and l>=4 and DBL.get(n): SOLO.append([t+5,t+ln-10,m(DBL[n]),int(min(124,v*0.8))])
             t+=ln
@@ -502,17 +506,22 @@ B2_SOLO=[
  [("B5",4,'ham'),("F#5",2,0),("D5",2,0),("B4",4,0)],                                # Bm
  [("A#4",2,0),("C#5",2,0),("E5",2,0),("F#5",2,0),("A#5",4,0)],                   # F#7
  [("G#5",2,0),("F#5",2,0),("D5",2,0),("B4",2,0),("G#4",4,0)]]                        # G#m7b5
-def solo_bars(bar0,spec,base):
+def solo_bars(bar0,spec,base,low=0):
     for k,bar in enumerate(spec):
         t=(bar0+k)*BAR
         for j,(n,l,orn) in enumerate(bar):
+            if k<low: n=n[:-1]+str(int(n[-1])-1)            # first bars an octave lower (darker), then back up
             acc=1.0 if (j==0 or l>=4) else 0.88; v=(base+2*k)*acc
+            if k<low:                                        # low bars: louder, dug in, pushed, chopped short notes
+                v*=1.28 if (j==0 or l>=4) else 1.18
+                if l==1:
+                    g3(t-8,85,n,v); t+=120; continue
             if orn=='ham':                                   # hammer-on from a whole tone below
                 SOLO.append([t,t+70,m(n)-2,int(v*0.85)]); g3(t+70,l*120-80,n,v)
-            else: g3(t,l*120-10,n,v,orn or None)
+            else: g3(t-(8 if k<low else 0),l*120-10,n,v,orn or None)
             t+=l*120
 solo_bars(st['B1'],B1_SOLO,86)
-solo_bars(st['B2'],B2_SOLO,94)
+solo_bars(st['B2'],B2_SOLO,94,low=4)       # B2: starts dark, an octave down, climbs back in bar 5
 # the riff before the outro hook (original, in the spirit of a 60s country-waltz lead)
 tr_=st['Riff']*BAR
 def riff_note(t,l,n,v,orn):
@@ -533,7 +542,14 @@ HARM=[]
 # A sections: electric (Gilmour) line, mostly falling; A3 alternates bar by bar, A4 in two-bar sweeps
 # (note, quarters, ornament)  ornaments: 'vib' upward vibrato | 'bend' whole-tone bend up into the note
 #                             'rel' pre-bent a whole tone, released down to the written note
-LINE4={'A2':[[("E4",1),("C#4",1),("A3",1)],                 # F#m   falling
+LINE4={'A1':[[],[],                                         # bars 1-2: guitar 1 alone
+             [("C#4",2,'vib'),("A3",1)],                    # F#m
+             [("B3",3,'vib')],                              # E6
+             [("F#4",2,'vib'),("B3",1)],                    # Gmaj9
+             [("D4",2,'rel'),("A3",1)],                     # A     E->D release
+             [("B3",2,'vib'),("A3",1)],                     # Gmaj9
+             [("A3",3,'vib')]],                             # D     -> A2
+       'A2':[[("E4",1),("C#4",1),("A3",1)],                 # F#m   falling
              [("B3",2,'rel'),("G#3",1)],                    # E6    C#->B sigh, falling
              [("C#4",2),("A3",1)],                          # F#m
              [("B3",3,'vib')],                              # E6    phrase end
@@ -557,7 +573,7 @@ LINE4={'A2':[[("E4",1),("C#4",1),("A3",1)],                 # F#m   falling
              [("A3",2,'rel'),("F#3",1)],
              [("D4",1),("B3",1),("A3",1)],
              [("F#3",3,'vib')]]}
-LEVEL4={'A2':60,'A3':64,'A4':64}
+LEVEL4={'A1':52,'A2':60,'A3':64,'A4':64}
 def g4B(bar,c,level):
     r,t3,f,s7=HI[c]
     pat=[(0,f,1.0),(240,f,0.8),(480,r,0.92),(720,f,0.82),(960,t3,0.95),(1080,r,0.85),(1200,s7 or t3,0.9),(1320,r,0.8)]
@@ -635,7 +651,12 @@ def humanise(L,seed,lag):
         LL.sort()
         for a,b in zip(LL,LL[1:]):
             if a[1]>b[0]-5: a[1]=max(a[0]+20,b[0]-5)
+for n in NOTES:                                   # bar 57: guitar 1's top G#4 -> E4, so the solo's A5 doesn't grind
+    if (st['Coda']+7)*BAR<=n[0]<(st['Coda']+7)*BAR+120 and n[2]==m("G#4"): n[2]=m("E4")
 humanise(NOTES,1940,5); humanise(BASS,1942,3); humanise(SOLO,1909,7); humanise(HARM,1965,4)
+PRE=240                                            # an 8th-note pickup before bar 1
+for i,n in enumerate(["G#2","C#3","G#3","B3","C#4","G#4"]):        # C#7 (no 3rd), raked low->high, lands on the hook
+    BASS.append([-150+i*24,880,m(n),min(127,int(118+i*1.5))])
 
 def squeeze(L,bars):
     for hb in sorted(bars,reverse=True):
@@ -684,10 +705,10 @@ def vl(n):
     while n:b.insert(0,(n&0x7f)|0x80);n>>=7
     return bytes(b)
 def track(name,L,ch,meta_head=b'',marks_=(),bends=()):
-    evs=[(t,-3,v,0) for t,v in bends]
-    for s_,e_,p_,v_ in L: evs.append((s_,1,p_,v_)); evs.append((e_,0,p_,0))
-    evs+= [(t,-1,n,0) for t,n in marks_]
-    evs+= [(t,-2,k,0) for t,k in (TS if marks_ else [])]
+    evs=[(t+PRE,-3,v,0) for t,v in bends]
+    for s_,e_,p_,v_ in L: evs.append((s_+PRE,1,p_,v_)); evs.append((e_+PRE,0,p_,0))
+    evs+= [(t+PRE,-1,n,0) for t,n in marks_]
+    evs+= [(t+PRE,-2,k,0) for t,k in (TS if marks_ else [])]
     evs.sort(key=lambda x:(x[0],x[1]))
     nm=name.encode(); tr=b'\x00\xff\x03'+bytes([len(nm)])+nm+meta_head+b'\x00'+bytes([0xC0|ch,0x19])
     last=0
@@ -699,7 +720,7 @@ def track(name,L,ch,meta_head=b'',marks_=(),bends=()):
         last=t
     tr+=b'\x00\xff\x2f\x00'
     return b'MTrk'+struct.pack('>I',len(tr))+tr
-meta=b'\x00\xff\x51\x03'+(666667).to_bytes(3,'big')+b'\x00\xff\x58\x04\x03\x02\x18\x08'
+meta=b'\x00\xff\x51\x03'+(666666).to_bytes(3,'big')+b'\x00\xff\x58\x04\x01\x03\x0c\x08'   # 1/8 pickup bar
 data=b'MThd'+struct.pack('>IHHH',6,1,4,PPQ)+track('Guitar 1',NOTES,0,meta,marks)+track('Guitar 2 (bass strings)',BASS,1)+track('Guitar 3 (solo)',SOLO,2,bends=bend_events())+track('Guitar 4 (electric)',HARM,3,bends=bend_events(HARM,BENDS4,(800,165,200)))
 import os
 OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'friday_afternoon_tear_and_smile.mid')

@@ -1,7 +1,7 @@
 # Friday Afternoon – Tear and Smile: transcript of prompts
 
 Rado's prompts, in order and as written (typos kept), from the conversation in which the
-piece was arranged with Claude, 26 November – 1 December 2026. Uploaded files are noted in [brackets].
+piece was arranged with Claude, 26 November – 2 December 2026. Uploaded files are noted in [brackets].
 
 ## 1. The progression
 
@@ -236,3 +236,28 @@ piece was arranged with Claude, 26 November – 1 December 2026. Uploaded files 
 133. Yes, accustic guitars sound much prominent now and strumming in the coda is great.
      A4 to B2 transition is real win and lowering 4th guitar returned B parts to more dark not so baroque style. Repetitions in the coda are still there, but twist and shout guitar "solo" is also repetitive, which sometimes makes the music stronger
 134. Yea please and send me instructions what to do
+
+## 12. Intro strum, darker B2 and v7
+
+135. Let's finish the coda variations:
+     I want last down double stop  that finishes into middle of 39 bar to up instead.
+     And long note in the bar 42 that starts on the second beat to go up or more down in order to prevent repetion.
+     Also I have an idea can we add guitar 4 in the first A, after first 2 bars l
+     Also can we make the intro more powerful by adding strumming - second guitar can do it
+136. [WAV export] The stunning in begging does not work as I expected. The long note in bar 57 sounds a bit to low.
+     But anyway can you make 60s remix
+137. Bigger and brighter
+138. Second strum is obsolete
+139. I mean the intro must have one initial aggressive strum, it can start a bit before the hook , do you see what I mean
+140. [Screenshot of the FL mixer] Btw this is how mixing console looks like
+141. Ohh I forgot to put guitar 4 on right
+142. I do not know why it shows 89, I have not changed the midi you shared
+143. [WAV export] Can you create 60s mix. Strum works now very well!!!
+144. I'd the composition well balanced
+145. Or can we make B2 darker?
+146. I like it but I can not hear guitar 3 very well, I looks like that is so well audible because it is much higher, now when it 1voctave lower I can not hear it.
+     Can incre5the volume in the lower bars and add some push aggression to paying
+147. [WAV export] Can you make 60s mix.
+148. Do I need to export one more time?
+149. I like the darker version and strumming at begging is fabulous 😀
+150. Let's update git hub

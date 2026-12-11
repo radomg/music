@@ -31,7 +31,7 @@ Tags: waltz, 3/4, indie, instrumental, strings, guitar, piano, Friday
 | A2 – A4 | Full band: driving bass, backbeat drums, pushes on beat 3-and |
 | B1 / B2 | Call and response: strings call, Guitar 4 answers; punchy Rhodes stabs |
 | Before B2 | The drop: the last bar of A4 empties out, a hi-hat roll builds into B2 |
-| Coda | Guitar 4 doubles the melody; the band thins out at the end |
+| Coda | Guitar 4 doubles the melody; Rado's original 4-guitar recording fades in and takes over the ending |
 
 ## Tracks in the MIDI
 
@@ -44,10 +44,31 @@ Tags: waltz, 3/4, indie, instrumental, strings, guitar, piano, Friday
 
 Tempo 90 BPM, F♯ minor (the 60s version is in F minor).
 
+## The coda blend
+
+In both released versions, the coda is not only the MIDI band. Rado's own
+4-guitar recording ("Friday Afternoon – Tear and Smile", v7), which lines up
+with the band version to the millisecond, fades in from the first bar of the
+coda and leads the riff and the ending, so the song ends the way the guitar
+versions do: building, played by Rado.
+
+- **Modern:** the guitars are blended into the band render, then the whole mix
+  gets a light master (gentle EQ, glue compression, −14 LUFS).
+- **60s:** the band gets the 60s treatment on its own (tape slowed one
+  semitone to F minor, warm EQ, tape saturation, room). Then it is mixed with
+  the 60s remix of the guitar version, which is already in F minor, so nothing
+  is processed twice. In the coda the guitars rise to level with the band,
+  then lead it by about 4–6 dB in the riff and ending.
+
 ## Files
 
+- `Friday Night - Tear and Smile.flac`: the modern master (−14 LUFS)
+- `Friday Night - Tear and Smile (60s).flac`: the 60s version (−14 LUFS)
 - `Friday Night - Tear and Smile.mid`: the arrangement
-- `cover.png` / `cover.svg`: the hand-drawn night cover
+- `cover.png` / `cover.svg`: the hand-drawn night cover (square)
+- `cover-vertical.png` / `.svg`: the same, vertical for stories
+- `cover-purple.png` / `.svg` and `cover-vertical-purple.png` / `.svg`:
+  the minimalist purple covers, a pair with the Friday Afternoon cover
 - `tools/`: stdlib-only Python that rebuilds the MIDI from `tools/src.mid`
   (`cd tools && python3 verify.py` rebuilds the MIDI and checks that every
   note fits its chord)

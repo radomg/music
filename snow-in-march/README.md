@@ -38,6 +38,28 @@ The tune started as an instrumental, "Snow in March". Rado liked it enough to wr
 
 The pitch-bend range is ±2 semitones (set in the files).
 
+## How it was made
+
+Made in December 2026 by Rado in BandLab (Android), with Claude for analysis, arrangement, MIDI writing and mixing.
+
+1. **The starting point.** Rado's own recording of the tune: rhythm guitar and solo guitar, played live without a click. He converted it to MIDI, wrote the lyrics, and recorded a guide vocal over it. He took out some of the solo guitar to leave room for the voice.
+2. **Analysis.** The two recordings (with and without the voice) share the same guitar take, so subtracting one from the other isolated the vocal. Rado then supplied a cleaner separated vocal, and that was used. The chords, form and melody were worked out from the MIDI and the audio: D major, with the A A B A form and the G → Gm turn as the heart of the song.
+3. **A steady grid.** The guitar parts were rebuilt on a strict 140 BPM grid. The vocal was gently time-stretched onto the grid (less than 10% almost everywhere), so the voice and the new band would line up.
+4. **Structure.** Rado reshaped the form. Halfway through A3 the voice stops and a solo takes over, B2 became an instrumental chorus, and A4 brings the voice back for the ending.
+5. **Rhythm guitar.** Rado's original strumming felt dull. An eighth-note pattern on the 140 grid sounded frantic, because the song is felt at 70 BPM. The final pattern follows the vocal phrasing: 16th pushes just before beats 2 and 3, and on the 4&, always playing the arriving chord.
+6. **A modern band.** Classic walking bass and backbeat drums sounded too 60s/70s, so they became an 808 bass with hook riffs, a half-time groove in A, and a four-on-the-floor drop in B. The Berlin Lead (first an organ, then an electric piano) comps on the guitar pushes and trades solos with the solo guitar, colouring the chords: the B♭ on the Gm, a #9 on the E7, diminished runs on the A7, and a D7#9 at the end. The solo guitar answers the voice, plays rhythmic chops, and solos with pitch-wheel bends.
+7. **The vocal.** Off-pitch notes were corrected only where needed (42 of 179 notes), with no other effects on the voice, and a soft double was added. The crack in the last long note was repaired with Rado's own steady D from the same note. His favourite, deliberately expressive lines in the last verse were kept.
+8. **The sax version.** The tenor sax first played the melody with added sax phrasing. Following Rado's raw pitch made it sound unnatural and out of tune, and the low register was inaudible. In the final part, the notes are the written melody an octave up, the scoops and dynamics are shaped by Rado's singing, the verses push with the band, the last verse starts tender, and from "Частица от нас" it builds into the final D. A distorted take is used in the verses and the climax, and a clean take in the tender part.
+9. **Mixing.** Mixed from separate WAV tracks exported from BandLab. The dull sound had three causes: dark guitar and organ presets (almost nothing above 8 kHz), a boxy area around 800 Hz–1 kHz, and BandLab's 128 kbps mixdown export. The fixes were a gentle exciter on the guitars and drums, mid cuts, a mono low end, soft-clipping the drum peaks, a stereo double on the rhythm guitar, section level rides so the song builds, and a master at −14 LUFS with peaks at −1.2 dB.
+
+### BandLab (Android) lessons
+
+- A multi-track MIDI file imports as a single track, so import one MIDI file per instrument.
+- Leading silence in a MIDI region can get trimmed, which shifts the part. A velocity-1 marker note at bar 1 prevents this.
+- Watch the project tempo. A 70 BPM file in a 140 BPM project plays at double speed.
+- The phone app exports mixdowns only as 128 kbps m4a. Export single tracks as WAV, or download a WAV mixdown from BandLab Web.
+- Turn BandLab's Mastering off before exporting, and keep track faders low enough that the exports don't clip.
+
 ## Lyrics
 
 ### 12А

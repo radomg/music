@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Fira Sans SemiBold,68,&H00E6F6FF,&H00E6F6FF,&H5A140C0A,&H00000000,0,0,0,0,100,100,0.5,0,3,16,0,2,90,90,470,1
+Style: Title,Fira Sans Light,50,&H00E6F6FF,&H00E6F6FF,&H5A140C0A,&H00000000,0,0,0,0,100,100,2,0,3,14,0,8,90,90,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:03.00,Title,,0,0,0,,{\fad(400,400)}Rado  ·  Стария клас (12А)
+Dialogue: 0,0:00:03.08,0:00:06.46,Lyric,,0,0,0,,{\fad(200,200)}Тази песен е за нас,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}This song is for us,
+Dialogue: 0,0:00:06.51,0:00:11.07,Lyric,,0,0,0,,{\fad(200,200)}да се завърнем отново в клас.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}so we can go back to class once more.
+Dialogue: 0,0:00:13.36,0:00:16.74,Lyric,,0,0,0,,{\fad(200,200)}Бяхме приятели добри,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}We were such good friends,
+Dialogue: 0,0:00:16.79,0:00:20.17,Lyric,,0,0,0,,{\fad(200,200)}помниш ли онези дни?\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}do you remember those days?
+Dialogue: 0,0:00:20.22,0:00:26.07,Lyric,,0,0,0,,{\fad(200,200)}Ти ела отново в 9-ти А.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}Come on back to 9th A.
+Dialogue: 0,0:00:27.08,0:00:30.46,Lyric,,0,0,0,,{\fad(200,200)}Хей, тази песен е за нас,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}Hey, this song is for us,
+Dialogue: 0,0:00:30.51,0:00:35.71,Lyric,,0,0,0,,{\fad(200,200)}да си спомним стария клас,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}to remember our old class,
+Dialogue: 0,0:00:37.36,0:00:40.74,Lyric,,0,0,0,,{\fad(200,200)}как животът бе пред нас,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}how life lay ahead of us,
+Dialogue: 0,0:00:40.79,0:00:44.17,Lyric,,0,0,0,,{\fad(200,200)}не губихме нито ден, ни час.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}we never lost a single day or hour.
+Dialogue: 0,0:00:44.22,0:00:49.10,Lyric,,0,0,0,,{\fad(200,200)}Върни се сега отново в 10-ти А.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}Come back now, back to 10th A.
+Dialogue: 0,0:00:49.15,0:00:51.89,Lyric,,0,0,0,,{\fad(200,200)}А как изследвахме безкрайно\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}And how endlessly we explored
+Dialogue: 0,0:00:51.94,0:00:55.31,Lyric,,0,0,0,,{\fad(200,200)}тайните незнайни\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}the hidden, unknown secrets
+Dialogue: 0,0:00:55.36,0:01:00.78,Lyric,,0,0,0,,{\fad(200,200)}на този свят край нас.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}of this world around us.
+Dialogue: 0,0:01:01.36,0:01:05.60,Lyric,,0,0,0,,{\fad(200,200)}И как очаквахме с надежда\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}And how we waited, full of hope,
+Dialogue: 0,0:01:05.65,0:01:09.03,Lyric,,0,0,0,,{\fad(200,200)}всяка наша среща,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}for every time we met,
+Dialogue: 0,0:01:09.08,0:01:14.28,Lyric,,0,0,0,,{\fad(200,200)}всеки нов ден.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}for every new day.
+Dialogue: 0,0:01:15.08,0:01:18.46,Lyric,,0,0,0,,{\fad(200,200)}Тази песен е за нас,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}This song is for us,
+Dialogue: 0,0:01:18.51,0:01:23.71,Lyric,,0,0,0,,{\fad(200,200)}да не забравим стария клас.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}so we won't forget our old class.
+Dialogue: 0,0:02:03.08,0:02:06.46,Lyric,,0,0,0,,{\fad(200,200)}Тази песен е за нас,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}This song is for us,
+Dialogue: 0,0:02:06.51,0:02:11.71,Lyric,,0,0,0,,{\fad(200,200)}да не забравим стария клас.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}so we won't forget our old class.
+Dialogue: 0,0:02:13.36,0:02:16.74,Lyric,,0,0,0,,{\fad(200,200)}Ще минат още много дни,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}Many more days will pass,
+Dialogue: 0,0:02:16.79,0:02:20.17,Lyric,,0,0,0,,{\fad(200,200)}сняг в косите ще вали,\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}snow will fall upon our hair,
+Dialogue: 0,0:02:20.22,0:02:26.07,Lyric,,0,0,0,,{\fad(200,200)}частица от нас остава в 12-ти клас.\N{\fnFira Sans\i1\fs54\c&HBFD6EE&}a little piece of us stays in 12th grade.

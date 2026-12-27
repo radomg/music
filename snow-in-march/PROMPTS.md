@@ -70,3 +70,52 @@ Rado's requests to Claude, in order (21–25 December 2026), in his own words. M
 52. It is much better!!! Can you ask opus high to improve it a bit more
 53. What do you think about this one, it is with a bit of distortion / Use them please
 54. I think we are done, please prepare github update, put my 60s vocals and last sax version, I suggest to keep Snow in March as instrumental title and Old Class (12A) as vocal title
+55. Have you put all the notes how we made it? / I think we put history of prompts before?
+
+## 25–26 December: vocal and sax together
+
+56. Can you create a mix with vocal and sax
+57. Do I need more sax? *(answer: no, keep the sax where it's special)*
+58. I like the idea to drop the sax from B1, but can you use it along with Berlin lead solo parts, it will give them some edge
+59. It kind of works but sax and Berlin lead clash in some places *(cause: the synth's ringing tails against the sax's next note)*
+60. Now sax is too little, it does not make much sense to have it, can you ask opus high to fix it *(result: a horn part in harmony with the synth)*
+61. Ooo, this is really good!!!
+62. Let's have only one, let's keep the last as final version, please add all the prompts and decisions to the git
+
+## 26 December: cover, SoundCloud and English lyrics
+
+63. Can you make a cover: gradient blue / dark purple, "Old Class" with "12 A" under it / Can you make letters more artistic
+64. No no, use this one *(Rado's own colour 80s cover became the official cover)*
+65. Can you generate 4 tags for SoundCloud / a short description, Bulgarian first, English second, saying the English translation is AI-generated
+66. Is the English version singable? / Can you ask opus high to do it
+
+## 27 December: the lyric video
+
+67. Can you prepare a video for the song. Use this set of pictures for different places in the song, add the text as captions, think of a colour and size that will keep the words visible
+68. Can you make it 16:9 and add some subtle image movement and some light colour filter change
+69. Can you make it 9:16. I have this video from Gemini that I like. Others are too AI
+70. Now it is really dull, use the video as the beginning. Use all the images that I have, the old ones and the new ones
+71. Use these too, the beginning is a bit clumsy, make it faster. For the B parts can you make different dynamics by blending the images in a collage
+72. Can you put English text, I think it is a good idea
+73. Can you ask opus high to make the video
+74. Can you share a YouTube description and tags / the thumbnail / it is not 9:16, is that OK? / I used this one *(the 12A portrait poster)*
+75. Can you split it into 3 videos for Facebook story / The audio is cut in the second part *(fixed: the fade-out was timed from the wrong point)*
+76. Is it a good idea to use only the last part as a story? But I like the solo parts / almost nobody will reach the last one *(decision: one story plus the full video as a Reel)*
+
+## Decisions along the way
+
+- Use Rado's separated vocal, not the one subtracted from the mix. Then go regular: a strict grid at 140 BPM (felt at 70) with the vocal fitted to it.
+- One MIDI file per instrument, because BandLab Android merges multi-track MIDI. A silent marker note at bar 1 stops BandLab trimming the start.
+- New form: A3 hands over to a solo, B2 is instrumental, A4 is the full last verse.
+- Rhythm guitar: the dull original, then a pattern that was twice too fast, then pushes on the slow pulse, then pushes that follow the vocal phrasing. In the end it's the most prominent instrument.
+- Modern rather than 60s/70s: 808 riffs, a half-time groove and a four-on-the-floor drop. A dull bass was replaced by hook riffs.
+- Lead: a pad/organ in a Jon Lord/Hendrix spirit, then harmonic colours, trading turns with the solo guitar, then playing on the rhythm grid and comping. The sound finally became Berlin Lead.
+- Solo guitar: answers the voice instead of copying the melody, gets pitch-wheel bends, and plays rhythmic chops when it isn't soloing.
+- Mixing from separate WAV tracks. The dullness came from dark presets, an 800 Hz–1 kHz build-up and the 128 kbps export.
+- Vocal: polish and double it, use the 60s treatment, repair the final crack, and keep the deliberate expressive lines.
+- Sax version: tender plus aggressive, then the octave up and following Rado's singing, then an Opus refinement, then distorted and clean takes combined.
+- Final: one vocal version, "Old Class (12A)", with sax in the solos and the ending, plus the instrumental "Snow in March".
+- Video: Rado preferred his own Gemini classroom clip and the hand-drawn-looking posters over the cleaner AI pictures. Vertical 9:16 first, the Gemini clip only as a fast opening, every picture used in class order (9A → 10A → 11A → 12A), black-and-white for the last verse, cuts on the bar lines.
+- B parts get their own look: sliding strips, polaroids, grids and film strips. The final version is the one made by Opus (high), with beat-driven zooms, film grain and snow on "сняг в косите ще вали".
+- Captions: Bulgarian on top in bold cream, Opus's literal English translation under it in smaller italics, both in a dark band so they stay readable.
+- Release: YouTube with the full lyrics in both languages, the 12A portrait poster as the thumbnail, the full song as a Facebook Reel and one story that links to it.

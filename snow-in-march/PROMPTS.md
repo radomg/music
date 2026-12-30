@@ -1,6 +1,6 @@
 # Prompt history — Snow in March / Old Class (12A)
 
-Rado's requests to Claude, in order (21–25 December 2026), in his own words. Messages that were only file uploads are left out.
+Rado's requests to Claude, in order (21–30 December 2026), in his own words. Messages that were only file uploads are left out.
 
 ## 21 December: starting out
 
@@ -102,6 +102,36 @@ Rado's requests to Claude, in order (21–25 December 2026), in his own words. M
 75. Can you split it into 3 videos for Facebook story / The audio is cut in the second part *(fixed: the fade-out was timed from the wrong point)*
 76. Is it a good idea to use only the last part as a story? But I like the solo parts / almost nobody will reach the last one *(decision: one story plus the full video as a Reel)*
 
+## 29 December: replacing the voice
+
+77. What I really want is to replace my voice part do you see sax solo part
+78. Can you share sax isecas lead singer midi
+79. Can you make a mix with added tenor sax as lead, not that there is 1 intro bar / I can share all the tracks
+80. The solo guitar is not audible the rhythm guitar is too laud decease its volume a bit, I think you removed half barcfrom intro *(he was right: the intro is two bars on the 140 grid)*
+81. I think Berlin lead is not very well audible in the mix, and solo sax is a bit laud, one ask can you as opus Max to add solo guitar part that isxsax harmony in A parts and B1 part along with leadcsax
+82. I think this sax part is missing completely. Also I transposed second solo guitar 1 octave lower
+83. Can you make low solo guitar part a bit more interesting and aggressive, remember my rough vocal 🤣 / Because now it is very polished, I really like it, but I want this live singing energy
+84. I like opus Max part more, can you make it a bit more aggressive
+
+## 30 December: the guitar versions
+
+85. Can you this tracks instead of melody sax and melody guitar, increase the volume of solo sax a bit
+86. I replaced tenor sax with *(Clean Guitar, Classic Drive)* And moved it 1 octave lower, can fix the track to be like guitarist playing it with more articulation, since bands Lab is very good with blends and slides you can make it like Garry Moore or George Harrison playing low notes solo melody, do not change the tones just the dynamics and articulations
+87. There is no build up in the last part, that is why I rised last A part solo guitar 1 octave higher, also please check the volume at the end, there something wrong I think all the instruments are low and in the last phrase volume jumps, the volume should build up, right
+88. Now is very good, one last ask for the lead guitar, can you add more dynamic into it, you can add some attack or change a bit notes duration like real guitarist ask opus Max to try it
+89. Can you make similar adjustments to harmony guitar if they are needed
+90. It is a bit choppy, but it is very very good
+91. I think melody and Harmony guitars are a bit low in the mix, and are a bit hidden. The volume build up at the end is a bit strange. Can you make 60s sound of melody guitar?
+92. One last ask, check if harmony guitar need 60s mix
+93. Can you make for me mix with only lead and Harmony guitars. For the silence I do not know which is better, to skip it or to put Berlin lead +sax and solo guitar
+94. I really love this!!! Can we make lead and harmony guitar parts more melodic, since we not limited to sing silables now you can combine some notes and make them longer and use vibrato also you can add some ornament ore phrase notes, I am thinking about albatross and sun king, and the end kastcdong of abbey road
+95. But I hardly recognize the melody now
+96. Can you create the whole song mix
+97. Harmony guitar is very low it sounds strange both sound a bit low / No no they were laud enough. I wanted harmony guitar higher, and your change 1 octave higher worked well. Solo Guitar leaks are not audiable
+98. The last guitars are too smooth to mild and to laud. Also Rythm guitar is not audiable
+99. Oooi, you did it!!!
+100. Prepare for hub update please and 2 guitars mix
+
 ## Decisions along the way
 
 - Use Rado's separated vocal, not the one subtracted from the mix. Then go regular: a strict grid at 140 BPM (felt at 70) with the vocal fitted to it.
@@ -119,3 +149,9 @@ Rado's requests to Claude, in order (21–25 December 2026), in his own words. M
 - B parts get their own look: sliding strips, polaroids, grids and film strips. The final version is the one made by Opus (high), with beat-driven zooms, film grain and snow on "сняг в косите ще вали".
 - Captions: Bulgarian on top in bold cream, Opus's literal English translation under it in smaller italics, both in a dark band so they stay readable.
 - Release: YouTube with the full lyrics in both languages, the 12A portrait poster as the thumbnail, the full song as a Facebook Reel and one story that links to it.
+- Replacing the voice: first the sax as the singer, then a guitar an octave lower, close to Rado's own register.
+- Guitar articulation: the first harmony part by Opus (max) was preferred over a much rougher rewrite. Attitude was added on top of it instead.
+- Ending: one steady climb with no volume jumps. The last verse goes up an octave.
+- Two guitars: the gaps are filled by the Berlin Lead, sax and solo guitar rather than cut.
+- Melodic version: new phrases were rejected because the tune got lost. All 195 sung notes stay in place, joined by glides.
+- Final full band: harmony an octave higher, solo guitar licks clearly audible, rhythm guitar forward again, lead and harmony rougher and quieter.

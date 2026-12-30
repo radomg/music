@@ -7,6 +7,9 @@ The tune started as an instrumental, "Snow in March". Rado liked it enough to wr
 - **Snow in March.flac**: the instrumental version. A tenor sax plays the melody: distorted in the verses and choruses, clean and tender at the start of the last verse, then building into the final D.
 - **Old Class (12A).flac** (Bulgarian: Стария клас (12А)): the final vocal version. Rado sings it, with the vocal mixed in a mid-60s style: warm, compressed, double-tracked, with echo-chamber reverb. A distorted tenor sax plays a horn part in harmony with the Berlin Lead in the solos, stays out of the chorus, and comes in at "Частица от нас" to rise with the voice into the final D.
 
+- **Snow in March - full band melodic.flac**: the final guitar version, 30 December 2026. The whole band, with a lead guitar playing the sung melody in long gliding notes, a harmony guitar a 5th or 6th above it, and the solo guitar answering between the phrases. The rhythm guitar drives it.
+- **Snow in March - two guitars.flac**: the intimate version. Only the lead and harmony guitars, with a 60s amp sound (tape echo on the lead, spring reverb). While they rest, the Berlin Lead, the sax and the solo guitar take over. There are no drums, bass or rhythm guitar, and no intro.
+
 - **cover.png**: the cover, 1220 × 1220, retro 80s style. It shows an evening classroom by the window, an acoustic guitar, an old school chair with a heart carved into it, the class photo, cassettes and a boombox, with "Old Class 12A" lettered across it.
 
 ## Details
@@ -14,7 +17,7 @@ The tune started as an instrumental, "Snow in March". Rado liked it enough to wr
 - Key: D major
 - Tempo: 140 BPM grid, felt as a 70 BPM half-time
 - Time signature: 4/4
-- Both mixes open with a one-bar intro of the rhythm guitar alone.
+- The full mixes open with the rhythm guitar alone: two bars on the 140 grid, which feels like one bar at 70. "Two guitars" starts straight on the melody.
 
 ## Structure (140 BPM bars, without the intro bar)
 
@@ -37,7 +40,11 @@ The tune started as an instrumental, "Snow in March". Rado liked it enough to wr
 | berlin_lead.mid | stabs on the guitar pushes, plus solos | Berlin Lead |
 | solo_guitar.mid | answers in the vocal rests, rhythm chops, solo with bends | electric guitar |
 | tenor_sax.mid | the melody an octave up, with scoops, vibrato and a final build (the lead in "Snow in March"; in "Old Class (12A)" only the ending from "Частица от нас" is used) | tenor sax |
-| sax_horn_solos.mid | horn part in harmony with the Berlin Lead solos, on the band's pushes (vocal version only) | tenor sax with distortion |
+| sax_horn_solos.mid | horn part in harmony with the Berlin Lead solos, on the band's pushes (vocal version, and both guitar versions). This file was transcribed back from the recorded track | tenor sax with distortion |
+| lead_guitar_melodic.mid | the sung melody in long glides with slow vibrato, last verse an octave higher (full band melodic) | Clean Guitar with an amp preset |
+| harmony_guitar_melodic.mid | long harmony notes, mostly a 5th or 6th above the melody (full band melodic) | same as the lead |
+| lead_guitar.mid | the same melody, picked: bends, breaths, choked notes and accents (two guitars) | Clean Guitar + Classic Drive |
+| solo_guitar_harmony.mid | the second guitar, in 3rds and 6ths with the melody, with slides and two-string hits (two guitars) | electric guitar |
 
 The pitch-bend range is ±2 semitones (set in the files).
 
@@ -57,6 +64,12 @@ Made in December 2026 by Rado in BandLab (Android), with Claude for analysis, ar
 
 10. **The final vocal version.** Rado's family preferred his voice to the instrumental. The two were combined: the 60s vocal, the sax rising at the end, and a sax horn part in the Berlin Lead solos. Doubling the synth's solo line note for note clashed, because the synth's notes keep ringing about 0.15 s after they end. Keeping only the strong notes left too little. So the final part harmonises with the synth (mostly a 3rd, 4th or 6th below), hits the band's pushes, and was checked to have no semitone or tritone rubs against the synth's ringing tails or the solo guitar.
 
+11. **The guitar versions.** At the end of December Rado wanted to replace his voice. The sax melody was moved down an octave and given to a guitar, which sounded closer to his singing. The bends, slides, vibrato and accents were then written in: George Harrison in the verses, Gary Moore in the chorus. The timing and loudness follow how he really sang: about 30 ms ahead of the beat in the chorus, about 25 ms behind it in the last verse.
+12. **The harmony guitar.** A second guitar was written in harmony with the melody. A much rougher rewrite was rejected. The first part was kept, with more slides, double hits and attack.
+13. **Dynamics.** The guitar sound ignores how hard a note is played and holds every note at the same level. So the dynamics come from note lengths and breaths in the MIDI, and from note-by-note volume in the mix.
+14. **Two guitars.** Rado asked for a mix with only the lead and harmony guitars. Instead of cutting the silence, the other solo instruments fill it.
+15. **The melodic version.** Inspired by the mood of "Albatross", "Sun King" and the end of Abbey Road: long gliding notes and vibrato. The first attempt added new phrases and kept only 136 of the 195 sung notes, and Rado hardly recognised his song. The second kept all 195 in place and only joined them. In the full band, the harmony moved up an octave (raised from the recorded track with software), the solo guitar licks and the rhythm guitar came forward, and the guitars got rougher and quieter.
+
 ## Key decisions
 
 - **Structure:** A3 hands over to a solo, B2 is instrumental, and A4 is the full last verse with the voice. There's a one-bar rhythm-guitar intro.
@@ -66,7 +79,9 @@ Made in December 2026 by Rado in BandLab (Android), with Claude for analysis, ar
 - **Ending:** the most important moment. A gradation from "Частица от нас" to a final D that is the loudest moment of the song.
 - **Sax:** the written melody an octave up, shaped by Rado's singing, distorted for edge and clean for tenderness. It's out of the chorus, in harmony with the solos, and rises at the end.
 - **Mixing:** light processing, mostly levels, EQ and a gentle master at −14 LUFS with peaks at −1.2 dB. Work from separate WAV tracks.
-- **Titles:** "Snow in March" for the instrumental, "Old Class (12A)" for the vocal version. "Old Class (12A)" is the final version.
+- **Guitar versions:** every sung note stays in its place. Ornaments may join notes, not replace them. The harmony must never hide the tune.
+- **Rhythm guitar:** it must stay clearly audible in the full band, also when other guitars are added.
+- **Titles:** "Snow in March" for the instrumental, "Old Class (12A)" for the vocal version. "Old Class (12A)" is the final vocal version, and "full band melodic" the final guitar version.
 
 ### BandLab (Android) lessons
 
@@ -75,6 +90,9 @@ Made in December 2026 by Rado in BandLab (Android), with Claude for analysis, ar
 - Watch the project tempo. A 70 BPM file in a 140 BPM project plays at double speed.
 - The phone app exports mixdowns only as 128 kbps m4a. Export single tracks as WAV, or download a WAV mixdown from BandLab Web.
 - Turn BandLab's Mastering off before exporting, and keep track faders low enough that the exports don't clip.
+- A guitar with a drive preset may ignore note velocity completely. Shape the dynamics with note lengths, and with volume in the mix.
+- That sound rings for 0.2–0.3 s after a note ends. End a note at least 130 ms before the next one if the gap should be heard.
+- Pitch bends of up to two semitones are followed exactly, so slides, bends and vibrato can be written in the MIDI.
 
 ## Lyric video
 
